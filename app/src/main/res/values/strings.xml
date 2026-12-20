@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">Dormot</string>
+    <string name="app_subtitle">%1$d Modules • Offline</string>
+
+    <!-- Bottom / Rail Navigation Tabs -->
+    <string name="tab_notes">Notes</string>
+    <string name="tab_atlas">Atlas</string>
+    <string name="tab_quizzes">Quizzes</string>
+    <string name="tab_progress">Progress</string>
+
+    <!-- Navigation & Actions -->
+    <string name="nav_menu_desc">Open contents drawer</string>
+    <string name="nav_search_desc">Search study notes</string>
+    <string name="nav_close_search_desc">Close search</string>
+    <string name="nav_clear_search_desc">Clear search query</string>
+    <string name="nav_prev_match_desc">Previous search match</string>
+    <string name="nav_next_match_desc">Next search match</string>
+    <string name="nav_bookmarks_desc">Saved bookmarks</string>
+    <string name="nav_appearance_desc">Reading comfort settings</string>
+    <string name="nav_bookmark_current_desc">Toggle bookmark for current section</string>
+    <string name="nav_master_current_desc">Mark current section mastered</string>
+    <string name="nav_note_current_desc">Edit personal note for current section</string>
+    <string name="nav_scroll_top_desc">Scroll to top</string>
+    <string name="nav_prev_section">Prev</string>
+    <string name="nav_next_section">Next</string>
+
+    <!-- Search & Drawer -->
+    <string name="search_placeholder">Search terms, signs, drugs…</string>
+    <string name="all_topics">All Topics</string>
+    <string name="drawer_contents_title">Study Guide Contents</string>
+    <string name="drawer_collapse_all">Collapse All</string>
+    <string name="drawer_expand_all">Expand All</string>
+    <string name="offline_ready_badge">100% Offline Ready</string>
+
+    <!-- Reading Comfort -->
+    <string name="appearance_title">Reading Comfort</string>
+    <string name="appearance_theme_label">Reading Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_warm">Warm Paper</string>
+    <string name="theme_dark">Dark</string>
+    <string name="appearance_text_size_label">Text Size</string>
+    <string name="size_small">Small</string>
+    <string name="size_normal">Normal</string>
+    <string name="size_large">Large</string>
+    <string name="appearance_spacing_label">Card Spacing</string>
+    <string name="spacing_compact">Compact</string>
+    <string name="spacing_comfortable">Comfortable</string>
+    <string name="appearance_images_label">Clinical Images</string>
+    <string name="images_full">Full</string>
+    <string name="images_compact">Compact</string>
+    <string name="images_hidden">Hidden</string>
+
+    <!-- Bookmarks & Personal Notes -->
+    <string name="bookmarks_title">Bookmarked Sections</string>
+    <string name="bookmarks_empty_title">No bookmarks yet</string>
+    <string name="bookmarks_empty_desc">Tap the bookmark button while reading or inside Contents to save high-yield sections for rapid review.</string>
+    <string name="personal_note_title">Personal Margin Note</string>
+    <string name="personal_note_placeholder">Add mnemonics, viva points, or exam pearls for this section…</string>
+    <string name="personal_note_save">Save Note</string>
+    <string name="personal_note_clear">Delete</string>
+    <string name="my_notes_empty_title">No personal notes yet</string>
+    <string name="my_notes_empty_desc">Tap the note icon while reading any section to attach offline clinical pearls and mnemonics.</string>
+
+    <!-- Clinical Atlas & OSCE Spotter -->
+    <string name="atlas_title">Clinical Photo Atlas</string>
+    <string name="atlas_search_hint">Filter lesions, signs, rashes…</string>
+    <string name="atlas_start_spotter">OSCE Spotter Quiz</string>
+    <string name="atlas_read_in_notes">Read in Notes</string>
+    <string name="atlas_empty_title">No matching clinical photos</string>
+    <string name="atlas_empty_desc">Try clearing the filter or switching back to All Topics.</string>
+    <string name="spotter_title">OSCE Clinical Spotter</string>
+    <string name="spotter_reveal">Reveal Diagnosis &amp; Clues</string>
+    <string name="spotter_got_it">Got It</string>
+    <string name="spotter_review_again">Review Again</string>
+    <string name="spotter_complete_title">Spotter Deck Complete</string>
+
+    <!-- Unified MCQ Exam Simulator -->
+    <string name="quizzes_title">Exam Simulator</string>
+    <string name="quiz_quick_drill">Quick 10-MCQ Drill</string>
+    <string name="quiz_quick_drill_desc">10 shuffled high-yield questions across all topics</string>
+    <string name="quiz_full_mock">Full %1$d-MCQ Mock Exam</string>
+    <string name="quiz_full_mock_desc">Complete dermatology curriculum practice exam</string>
+    <string name="quiz_mistake_bank">Mistake Bank Review</string>
+    <string name="quiz_mistake_bank_empty">Zero mistakes pending — great job!</string>
+    <string name="quiz_timed_mode">Timed Mode (1 min / Q)</string>
+    <string name="quiz_instant_feedback">Instant Answer Check</string>
+    <string name="quiz_by_topic_header">Practice by Topic</string>
+    <string name="quiz_submit_exam">Submit Exam</string>
+    <string name="quiz_finish_review">Finish</string>
+    <string name="quiz_retry_missed">Retry Missed</string>
+    <string name="quiz_not_attempted">Not attempted</string>
+    <string name="quiz_jump_action">Practice</string>
+    <string name="quiz_retake_action">Review</string>
+
+    <!-- Progress Hub -->
+    <string name="progress_title">Study Progress</string>
+    <string name="progress_resume">Resume Reading</string>
+    <string name="progress_tab_topics">Topics</string>
+    <string name="progress_tab_bookmarks">Bookmarks</string>
+    <string name="progress_tab_notes">My Notes</string>
+    <string name="loading_notes">Preparing offline dermatology notes…</string>
+
+    <!-- Author Attribution & About -->
+    <string name="author_name">Abdul-Latif M.A</string>
+    <string name="about_section_label">About</string>
+</resources>

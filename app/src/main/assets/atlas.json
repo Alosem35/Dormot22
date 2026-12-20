@@ -1,0 +1,2154 @@
+{
+  "images": [
+    {
+      "id": "photo_001",
+      "assetPath": "images/img_001.jpg",
+      "title": "Macule",
+      "detail": "Flat, circumscribed change in skin color (< 1 cm)",
+      "caption": "1. Macule – Flat, circumscribed change in skin color (< 1 cm)",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_002",
+      "assetPath": "images/img_002.jpg",
+      "title": "Primary Skin Lesions",
+      "detail": "2. Primary Skin Lesions",
+      "caption": "2. Primary Skin Lesions",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_003",
+      "assetPath": "images/img_003.jpg",
+      "title": "Papule",
+      "detail": "Solid, elevated, circumscribed lesion (< 1 cm)",
+      "caption": "3. Papule – Solid, elevated, circumscribed lesion (< 1 cm)",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_004",
+      "assetPath": "images/img_004.jpg",
+      "title": "Primary Skin Lesions",
+      "detail": "2. Primary Skin Lesions",
+      "caption": "2. Primary Skin Lesions",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_005",
+      "assetPath": "images/img_005.jpg",
+      "title": "Primary Skin Lesions",
+      "detail": "2. Primary Skin Lesions",
+      "caption": "2. Primary Skin Lesions",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_006",
+      "assetPath": "images/img_006.jpg",
+      "title": "Tumor",
+      "detail": "Large solid mass, generally greater than 2 cm",
+      "caption": "6. Tumor – Large solid mass, generally greater than 2 cm",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_007",
+      "assetPath": "images/img_007.jpg",
+      "title": "Vesicle",
+      "detail": "Small, circumscribed, fluid-filled lesion (< 1 cm)",
+      "caption": "7. Vesicle – Small, circumscribed, fluid-filled lesion (< 1 cm)",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_008",
+      "assetPath": "images/img_008.jpg",
+      "title": "Primary Skin Lesions",
+      "detail": "2. Primary Skin Lesions",
+      "caption": "2. Primary Skin Lesions",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_009",
+      "assetPath": "images/img_009.jpg",
+      "title": "Pustule",
+      "detail": "Circumscribed, elevated lesion containing purulent material",
+      "caption": "9. Pustule – Circumscribed, elevated lesion containing purulent material",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_010",
+      "assetPath": "images/img_010.jpg",
+      "title": "Wheal (urtica)",
+      "detail": "Transient, raised, edematous lesion caused by dermal edema",
+      "caption": "10. Wheal (urtica) – Transient, raised, edematous lesion caused by dermal edema",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_011",
+      "assetPath": "images/img_011.jpg",
+      "title": "Nodule",
+      "detail": "Erythema nodosum producing tender inflammatory nodules over the shins",
+      "caption": "11. Nodule – Erythema nodosum producing tender inflammatory nodules over the shins",
+      "topicId": "t1",
+      "sectionId": "t1-sec-2",
+      "sectionTitle": "2. Primary Skin Lesions"
+    },
+    {
+      "id": "photo_012",
+      "assetPath": "images/img_012.jpg",
+      "title": "Scale",
+      "detail": "Flakes or plates of shed stratum corneum",
+      "caption": "1. Scale – Flakes or plates of shed stratum corneum",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_013",
+      "assetPath": "images/img_013.jpg",
+      "title": "Crust",
+      "detail": "Dried serum, blood, or pus on the skin surface",
+      "caption": "2. Crust – Dried serum, blood, or pus on the skin surface",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_014",
+      "assetPath": "images/img_014.jpg",
+      "title": "Lichenification",
+      "detail": "Thickening of skin with exaggerated skin markings",
+      "caption": "3. Lichenification – Thickening of skin with exaggerated skin markings",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_015",
+      "assetPath": "images/img_015.jpg",
+      "title": "Excoriation",
+      "detail": "Superficial skin loss caused by scratching",
+      "caption": "4. Excoriation – Superficial skin loss caused by scratching",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_016",
+      "assetPath": "images/img_016.jpg",
+      "title": "Erosion",
+      "detail": "Superficial loss of epidermis",
+      "caption": "5. Erosion – Superficial loss of epidermis",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_017",
+      "assetPath": "images/img_017.jpg",
+      "title": "Ulcer",
+      "detail": "Loss of epidermis and at least part of the dermis",
+      "caption": "6. Ulcer – Loss of epidermis and at least part of the dermis",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_018",
+      "assetPath": "images/img_018.jpg",
+      "title": "Atrophy",
+      "detail": "Thinning of the epidermis, dermis, or subcutaneous tissue",
+      "caption": "7. Atrophy – Thinning of the epidermis, dermis, or subcutaneous tissue",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_019",
+      "assetPath": "images/img_019.jpg",
+      "title": "Scar",
+      "detail": "Fibrous tissue replacing damaged dermis",
+      "caption": "8. Scar – Fibrous tissue replacing damaged dermis",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_020",
+      "assetPath": "images/img_020.jpg",
+      "title": "Erosion",
+      "detail": "Epidermis only",
+      "caption": "Erosion – Epidermis only",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_021",
+      "assetPath": "images/img_021.jpg",
+      "title": "Ulcer",
+      "detail": "Dermis involved",
+      "caption": "Ulcer – Dermis involved",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_022",
+      "assetPath": "images/img_022.jpg",
+      "title": "Excoriation",
+      "detail": "Scratch-induced loss",
+      "caption": "Excoriation – Scratch-induced loss",
+      "topicId": "t1",
+      "sectionId": "t1-sec-3",
+      "sectionTitle": "3. Secondary Skin Lesions"
+    },
+    {
+      "id": "photo_023",
+      "assetPath": "images/img_023.jpg",
+      "title": "Annular",
+      "detail": "Ring-shaped lesion, often with central clearing (tinea corporis)",
+      "caption": "Annular – Ring-shaped lesion, often with central clearing (tinea corporis)",
+      "topicId": "t1",
+      "sectionId": "t1-sec-4",
+      "sectionTitle": "4. Shape & Configuration"
+    },
+    {
+      "id": "photo_024",
+      "assetPath": "images/img_024.jpg",
+      "title": "Nummular (discoid)",
+      "detail": "Coin-shaped lesions (nummular eczema)",
+      "caption": "Nummular (discoid) – Coin-shaped lesions (nummular eczema)",
+      "topicId": "t1",
+      "sectionId": "t1-sec-4",
+      "sectionTitle": "4. Shape & Configuration"
+    },
+    {
+      "id": "photo_025",
+      "assetPath": "images/img_025.jpg",
+      "title": "Targetoid (iris lesion)",
+      "detail": "Concentric rings with different colors (erythema multiforme)",
+      "caption": "Targetoid (iris lesion) – Concentric rings with different colors (erythema multiforme)",
+      "topicId": "t1",
+      "sectionId": "t1-sec-4",
+      "sectionTitle": "4. Shape & Configuration"
+    },
+    {
+      "id": "photo_026",
+      "assetPath": "images/img_026.jpg",
+      "title": "Linear",
+      "detail": "Lesions arranged in a line",
+      "caption": "Linear – Lesions arranged in a line",
+      "topicId": "t1",
+      "sectionId": "t1-sec-4",
+      "sectionTitle": "4. Shape & Configuration"
+    },
+    {
+      "id": "photo_027",
+      "assetPath": "images/img_027.jpg",
+      "title": "Grouped (herpetiform)",
+      "detail": "Multiple lesions clustered together",
+      "caption": "Grouped (herpetiform) – Multiple lesions clustered together",
+      "topicId": "t1",
+      "sectionId": "t1-sec-4",
+      "sectionTitle": "4. Shape & Configuration"
+    },
+    {
+      "id": "photo_028",
+      "assetPath": "images/img_028.jpg",
+      "title": "Serpiginous",
+      "detail": "Winding, snake-like configuration (cutaneous larva migrans)",
+      "caption": "Serpiginous – Winding, snake-like configuration (cutaneous larva migrans)",
+      "topicId": "t1",
+      "sectionId": "t1-sec-4",
+      "sectionTitle": "4. Shape & Configuration"
+    },
+    {
+      "id": "photo_029",
+      "assetPath": "images/img_029.jpg",
+      "title": "Confluent",
+      "detail": "Individual lesions merge together into larger areas",
+      "caption": "Confluent – Individual lesions merge together into larger areas",
+      "topicId": "t1",
+      "sectionId": "t1-sec-4",
+      "sectionTitle": "4. Shape & Configuration"
+    },
+    {
+      "id": "photo_030",
+      "assetPath": "images/img_030.jpg",
+      "title": "Discrete",
+      "detail": "Individual lesions remain separate and distinct",
+      "caption": "Discrete – Individual lesions remain separate and distinct",
+      "topicId": "t1",
+      "sectionId": "t1-sec-4",
+      "sectionTitle": "4. Shape & Configuration"
+    },
+    {
+      "id": "photo_031",
+      "assetPath": "images/img_031.jpg",
+      "title": "Flexural surfaces",
+      "detail": "Antecubital and popliteal fossae, neck, wrists (Atopic dermatitis)",
+      "caption": "Flexural surfaces – Antecubital and popliteal fossae, neck, wrists (Atopic dermatitis)",
+      "topicId": "t1",
+      "sectionId": "t1-sec-5",
+      "sectionTitle": "5. Distribution of Lesions"
+    },
+    {
+      "id": "photo_032",
+      "assetPath": "images/img_032.jpg",
+      "title": "Extensor surfaces",
+      "detail": "Elbows, knees, scalp, and lumbosacral region (Psoriasis)",
+      "caption": "Extensor surfaces – Elbows, knees, scalp, and lumbosacral region (Psoriasis)",
+      "topicId": "t1",
+      "sectionId": "t1-sec-5",
+      "sectionTitle": "5. Distribution of Lesions"
+    },
+    {
+      "id": "photo_033",
+      "assetPath": "images/img_033.jpg",
+      "title": "Blanching",
+      "detail": "Redness fades under pressure because blood is within vessels and is displaced",
+      "caption": "Blanching – Redness fades under pressure because blood is within vessels and is displaced",
+      "topicId": "t1",
+      "sectionId": "t1-sec-6",
+      "sectionTitle": "6. Color & Vascular Terms"
+    },
+    {
+      "id": "photo_034",
+      "assetPath": "images/img_034.jpg",
+      "title": "Non-blanching",
+      "detail": "Color persists because blood has extravasated outside vessels",
+      "caption": "Non-blanching – Color persists because blood has extravasated outside vessels",
+      "topicId": "t1",
+      "sectionId": "t1-sec-6",
+      "sectionTitle": "6. Color & Vascular Terms"
+    },
+    {
+      "id": "photo_035",
+      "assetPath": "images/img_035.jpg",
+      "title": "Special sign",
+      "detail": "Nikolsky sign",
+      "caption": "Special sign: Nikolsky sign",
+      "topicId": "t1",
+      "sectionId": "t1-sec-7",
+      "sectionTitle": "7. Descriptive Terms & Nikolsky"
+    },
+    {
+      "id": "photo_036",
+      "assetPath": "images/img_036.jpg",
+      "title": "How to describe an ulcer in a practical exam",
+      "detail": "8. Describing an Ulcer",
+      "caption": "How to describe an ulcer in a practical exam",
+      "topicId": "t1",
+      "sectionId": "t1-sec-8",
+      "sectionTitle": "8. Describing an Ulcer"
+    },
+    {
+      "id": "photo_037",
+      "assetPath": "images/img_037.jpg",
+      "title": "Case 1",
+      "detail": "Psoriasis",
+      "caption": "Case 1: Psoriasis",
+      "topicId": "t1",
+      "sectionId": "t1-sec-10",
+      "sectionTitle": "10. Clinical Examples"
+    },
+    {
+      "id": "photo_038",
+      "assetPath": "images/img_038.jpg",
+      "title": "Case 2",
+      "detail": "Tinea corporis",
+      "caption": "Case 2: Tinea corporis",
+      "topicId": "t1",
+      "sectionId": "t1-sec-10",
+      "sectionTitle": "10. Clinical Examples"
+    },
+    {
+      "id": "photo_039",
+      "assetPath": "images/img_039.jpg",
+      "title": "Case 3",
+      "detail": "Lichen planus",
+      "caption": "Case 3: Lichen planus",
+      "topicId": "t1",
+      "sectionId": "t1-sec-10",
+      "sectionTitle": "10. Clinical Examples"
+    },
+    {
+      "id": "photo_040",
+      "assetPath": "images/img_040.jpg",
+      "title": "Case 4",
+      "detail": "Herpes zoster",
+      "caption": "Case 4: Herpes zoster",
+      "topicId": "t1",
+      "sectionId": "t1-sec-10",
+      "sectionTitle": "10. Clinical Examples"
+    },
+    {
+      "id": "photo_041",
+      "assetPath": "images/img_041.jpg",
+      "title": "Case 5",
+      "detail": "Vitiligo",
+      "caption": "Case 5: Vitiligo",
+      "topicId": "t1",
+      "sectionId": "t1-sec-10",
+      "sectionTitle": "10. Clinical Examples"
+    },
+    {
+      "id": "photo_042",
+      "assetPath": "images/img_042.jpg",
+      "title": "Psoriasis",
+      "detail": "Well-demarcated erythematous plaques with silvery-white scales",
+      "caption": "Psoriasis – Well-demarcated erythematous plaques with silvery-white scales",
+      "topicId": "t2",
+      "sectionId": "t2-sec-1",
+      "sectionTitle": "1. Psoriasis"
+    },
+    {
+      "id": "photo_043",
+      "assetPath": "images/img_043.jpg",
+      "title": "Psoriasis",
+      "detail": "Extensor scaly plaques",
+      "caption": "Psoriasis – Extensor scaly plaques",
+      "topicId": "t2",
+      "sectionId": "t2-sec-1",
+      "sectionTitle": "1. Psoriasis"
+    },
+    {
+      "id": "photo_044",
+      "assetPath": "images/img_044.jpg",
+      "title": "Psoriasis",
+      "detail": "Guttate drop-like scaly lesions",
+      "caption": "Psoriasis – Guttate drop-like scaly lesions",
+      "topicId": "t2",
+      "sectionId": "t2-sec-1",
+      "sectionTitle": "1. Psoriasis"
+    },
+    {
+      "id": "photo_045",
+      "assetPath": "images/img_045.jpg",
+      "title": "Chronic plaque psoriasis",
+      "detail": "Most common type",
+      "caption": "1. Chronic plaque psoriasis – Most common type",
+      "topicId": "t2",
+      "sectionId": "t2-sec-1",
+      "sectionTitle": "1. Psoriasis"
+    },
+    {
+      "id": "photo_046",
+      "assetPath": "images/img_046.jpg",
+      "title": "Erythrodermic psoriasis",
+      "detail": "Generalized erythema and scaling",
+      "caption": "3. Erythrodermic psoriasis – Generalized erythema and scaling",
+      "topicId": "t2",
+      "sectionId": "t2-sec-1",
+      "sectionTitle": "1. Psoriasis"
+    },
+    {
+      "id": "photo_047",
+      "assetPath": "images/img_047.jpg",
+      "title": "Pustular psoriasis",
+      "detail": "Sterile pustules on erythematous skin",
+      "caption": "4. Pustular psoriasis – Sterile pustules on erythematous skin",
+      "topicId": "t2",
+      "sectionId": "t2-sec-1",
+      "sectionTitle": "1. Psoriasis"
+    },
+    {
+      "id": "photo_048",
+      "assetPath": "images/img_048.jpg",
+      "title": "Inverse psoriasis",
+      "detail": "Smooth, shiny erythematous plaques in flexural areas",
+      "caption": "5. Inverse psoriasis – Smooth, shiny erythematous plaques in flexural areas",
+      "topicId": "t2",
+      "sectionId": "t2-sec-1",
+      "sectionTitle": "1. Psoriasis"
+    },
+    {
+      "id": "photo_049",
+      "assetPath": "images/img_039.jpg",
+      "title": "Lichen planus",
+      "detail": "Violaceous polygonal flat-topped papules with Wickham striae",
+      "caption": "Lichen planus – Violaceous polygonal flat-topped papules with Wickham striae",
+      "topicId": "t2",
+      "sectionId": "t2-sec-2",
+      "sectionTitle": "2. Lichen planus"
+    },
+    {
+      "id": "photo_050",
+      "assetPath": "images/img_049.jpg",
+      "title": "Lichen planus",
+      "detail": "Cutaneous presentation",
+      "caption": "Lichen planus – Cutaneous presentation",
+      "topicId": "t2",
+      "sectionId": "t2-sec-2",
+      "sectionTitle": "2. Lichen planus"
+    },
+    {
+      "id": "photo_051",
+      "assetPath": "images/img_050.jpg",
+      "title": "Lichen planus",
+      "detail": "Oral buccal mucosa white lacy pattern",
+      "caption": "Lichen planus – Oral buccal mucosa white lacy pattern",
+      "topicId": "t2",
+      "sectionId": "t2-sec-2",
+      "sectionTitle": "2. Lichen planus"
+    },
+    {
+      "id": "photo_052",
+      "assetPath": "images/img_051.jpg",
+      "title": "Pityriasis rosea",
+      "detail": "Herald patch with peripheral collarette scaling",
+      "caption": "Pityriasis rosea – Herald patch with peripheral collarette scaling",
+      "topicId": "t2",
+      "sectionId": "t2-sec-3",
+      "sectionTitle": "3. Pityriasis rosea"
+    },
+    {
+      "id": "photo_053",
+      "assetPath": "images/img_052.jpg",
+      "title": "Pityriasis rosea",
+      "detail": "Acute eruption of oval scaly plaques",
+      "caption": "Pityriasis rosea – Acute eruption of oval scaly plaques",
+      "topicId": "t2",
+      "sectionId": "t2-sec-3",
+      "sectionTitle": "3. Pityriasis rosea"
+    },
+    {
+      "id": "photo_054",
+      "assetPath": "images/img_053.jpg",
+      "title": "Pityriasis rosea",
+      "detail": "Christmas-tree pattern on the trunk",
+      "caption": "Pityriasis rosea – Christmas-tree pattern on the trunk",
+      "topicId": "t2",
+      "sectionId": "t2-sec-3",
+      "sectionTitle": "3. Pityriasis rosea"
+    },
+    {
+      "id": "photo_055",
+      "assetPath": "images/img_054.jpg",
+      "title": "Seborrheic dermatitis",
+      "detail": "Scalp scaling and erythema",
+      "caption": "Seborrheic dermatitis – Scalp scaling and erythema",
+      "topicId": "t2",
+      "sectionId": "t2-sec-4",
+      "sectionTitle": "4. Seborrheic dermatitis"
+    },
+    {
+      "id": "photo_056",
+      "assetPath": "images/img_055.jpg",
+      "title": "Seborrheic dermatitis",
+      "detail": "Facial sebaceous distribution",
+      "caption": "Seborrheic dermatitis – Facial sebaceous distribution",
+      "topicId": "t2",
+      "sectionId": "t2-sec-4",
+      "sectionTitle": "4. Seborrheic dermatitis"
+    },
+    {
+      "id": "photo_057",
+      "assetPath": "images/img_056.jpg",
+      "title": "Seborrheic dermatitis",
+      "detail": "Greasy yellowish scales",
+      "caption": "Seborrheic dermatitis – Greasy yellowish scales",
+      "topicId": "t2",
+      "sectionId": "t2-sec-4",
+      "sectionTitle": "4. Seborrheic dermatitis"
+    },
+    {
+      "id": "photo_058",
+      "assetPath": "images/img_057.jpg",
+      "title": "Pityriasis rubra pilaris (PRP)",
+      "detail": "Orange-red erythema with islands of sparing",
+      "caption": "Pityriasis rubra pilaris (PRP) – Orange-red erythema with islands of sparing",
+      "topicId": "t2",
+      "sectionId": "t2-sec-5",
+      "sectionTitle": "5. Pityriasis rubra pilaris"
+    },
+    {
+      "id": "photo_059",
+      "assetPath": "images/img_058.jpg",
+      "title": "Atopic dermatitis (AD)",
+      "detail": "Chronic pruritic flexural eczema",
+      "caption": "Atopic dermatitis (AD) – Chronic pruritic flexural eczema",
+      "topicId": "t3",
+      "sectionId": "t3-sec-2",
+      "sectionTitle": "2. Atopic dermatitis (AD)"
+    },
+    {
+      "id": "photo_060",
+      "assetPath": "images/img_059.jpg",
+      "title": "Atopic dermatitis (AD)",
+      "detail": "Flexural crease involvement",
+      "caption": "Atopic dermatitis (AD) – Flexural crease involvement",
+      "topicId": "t3",
+      "sectionId": "t3-sec-2",
+      "sectionTitle": "2. Atopic dermatitis (AD)"
+    },
+    {
+      "id": "photo_061",
+      "assetPath": "images/img_060.jpg",
+      "title": "Atopic dermatitis (AD)",
+      "detail": "Eczema presentation on darker skin",
+      "caption": "Atopic dermatitis (AD) – Eczema presentation on darker skin",
+      "topicId": "t3",
+      "sectionId": "t3-sec-2",
+      "sectionTitle": "2. Atopic dermatitis (AD)"
+    },
+    {
+      "id": "photo_062",
+      "assetPath": "images/img_061.jpg",
+      "title": "Contact dermatitis",
+      "detail": "Nickel allergic contact dermatitis",
+      "caption": "Contact dermatitis – Nickel allergic contact dermatitis",
+      "topicId": "t3",
+      "sectionId": "t3-sec-3",
+      "sectionTitle": "3. Contact dermatitis"
+    },
+    {
+      "id": "photo_063",
+      "assetPath": "images/img_062.jpg",
+      "title": "Contact dermatitis",
+      "detail": "Irritant hand eczema from wet work",
+      "caption": "Contact dermatitis – Irritant hand eczema from wet work",
+      "topicId": "t3",
+      "sectionId": "t3-sec-3",
+      "sectionTitle": "3. Contact dermatitis"
+    },
+    {
+      "id": "photo_064",
+      "assetPath": "images/img_063.jpg",
+      "title": "Contact dermatitis",
+      "detail": "Exposure area distribution",
+      "caption": "Contact dermatitis – Exposure area distribution",
+      "topicId": "t3",
+      "sectionId": "t3-sec-3",
+      "sectionTitle": "3. Contact dermatitis"
+    },
+    {
+      "id": "photo_065",
+      "assetPath": "images/img_064.jpg",
+      "title": "A. Nummular (discoid) eczema",
+      "detail": "Coin-shaped erythematous scaly plaques",
+      "caption": "A. Nummular (discoid) eczema – Coin-shaped erythematous scaly plaques",
+      "topicId": "t3",
+      "sectionId": "t3-sec-4",
+      "sectionTitle": "4. Other eczematous disorders"
+    },
+    {
+      "id": "photo_066",
+      "assetPath": "images/img_065.jpg",
+      "title": "B. Lichen simplex chronicus (LSC)",
+      "detail": "Localized lichenified plaque",
+      "caption": "B. Lichen simplex chronicus (LSC) – Localized lichenified plaque",
+      "topicId": "t3",
+      "sectionId": "t3-sec-4",
+      "sectionTitle": "4. Other eczematous disorders"
+    },
+    {
+      "id": "photo_067",
+      "assetPath": "images/img_066.jpg",
+      "title": "C. Stasis dermatitis (venous eczema)",
+      "detail": "Lower leg erythema and hemosiderin pigmentation",
+      "caption": "C. Stasis dermatitis (venous eczema) – Lower leg erythema and hemosiderin pigmentation",
+      "topicId": "t3",
+      "sectionId": "t3-sec-4",
+      "sectionTitle": "4. Other eczematous disorders"
+    },
+    {
+      "id": "photo_068",
+      "assetPath": "images/img_067.jpg",
+      "title": "D. Dyshidrotic eczema (pompholyx)",
+      "detail": "Deep-seated vesicles on palms and sides of fingers",
+      "caption": "D. Dyshidrotic eczema (pompholyx) – Deep-seated vesicles on palms and sides of fingers",
+      "topicId": "t3",
+      "sectionId": "t3-sec-4",
+      "sectionTitle": "4. Other eczematous disorders"
+    },
+    {
+      "id": "photo_069",
+      "assetPath": "images/img_068.jpg",
+      "title": "Acne vulgaris",
+      "detail": "Comedones and inflammatory lesions",
+      "caption": "Acne vulgaris – Comedones and inflammatory lesions",
+      "topicId": "t4",
+      "sectionId": "t4-sec-1",
+      "sectionTitle": "1. Acne vulgaris"
+    },
+    {
+      "id": "photo_070",
+      "assetPath": "images/img_069.jpg",
+      "title": "Acne vulgaris",
+      "detail": "Inflammatory papules and pustules",
+      "caption": "Acne vulgaris – Inflammatory papules and pustules",
+      "topicId": "t4",
+      "sectionId": "t4-sec-1",
+      "sectionTitle": "1. Acne vulgaris"
+    },
+    {
+      "id": "photo_071",
+      "assetPath": "images/img_070.jpg",
+      "title": "Acne vulgaris",
+      "detail": "Deep nodulocystic acne",
+      "caption": "Acne vulgaris – Deep nodulocystic acne",
+      "topicId": "t4",
+      "sectionId": "t4-sec-1",
+      "sectionTitle": "1. Acne vulgaris"
+    },
+    {
+      "id": "photo_072",
+      "assetPath": "images/img_071.jpg",
+      "title": "Mild acne",
+      "detail": "Mainly comedones, with few papules or pustules",
+      "caption": "Mild acne – Mainly comedones, with few papules or pustules",
+      "topicId": "t4",
+      "sectionId": "t4-sec-1",
+      "sectionTitle": "1. Acne vulgaris"
+    },
+    {
+      "id": "photo_073",
+      "assetPath": "images/img_072.jpg",
+      "title": "Rosacea",
+      "detail": "Centrofacial erythema and papulopustules",
+      "caption": "Rosacea – Centrofacial erythema and papulopustules",
+      "topicId": "t4",
+      "sectionId": "t4-sec-3",
+      "sectionTitle": "3. Related acne disorders"
+    },
+    {
+      "id": "photo_074",
+      "assetPath": "images/img_073.jpg",
+      "title": "Rosacea",
+      "detail": "Persistent flushing and telangiectasia",
+      "caption": "Rosacea – Persistent flushing and telangiectasia",
+      "topicId": "t4",
+      "sectionId": "t4-sec-3",
+      "sectionTitle": "3. Related acne disorders"
+    },
+    {
+      "id": "photo_075",
+      "assetPath": "images/img_074.jpg",
+      "title": "Rosacea",
+      "detail": "Rhinophyma in advanced disease",
+      "caption": "Rosacea – Rhinophyma in advanced disease",
+      "topicId": "t4",
+      "sectionId": "t4-sec-3",
+      "sectionTitle": "3. Related acne disorders"
+    },
+    {
+      "id": "photo_076",
+      "assetPath": "images/img_076.jpg",
+      "title": "Hidradenitis suppurativa (HS)",
+      "detail": "Intertriginous painful nodules and abscesses",
+      "caption": "Hidradenitis suppurativa (HS) – Intertriginous painful nodules and abscesses",
+      "topicId": "t4",
+      "sectionId": "t4-sec-3",
+      "sectionTitle": "3. Related acne disorders"
+    },
+    {
+      "id": "photo_077",
+      "assetPath": "images/img_077.jpg",
+      "title": "Hidradenitis suppurativa (HS)",
+      "detail": "Hurley stage III sinus tracts and scarring",
+      "caption": "Hidradenitis suppurativa (HS) – Hurley stage III sinus tracts and scarring",
+      "topicId": "t4",
+      "sectionId": "t4-sec-3",
+      "sectionTitle": "3. Related acne disorders"
+    },
+    {
+      "id": "photo_078",
+      "assetPath": "images/img_078.jpg",
+      "title": "Hidradenitis suppurativa (HS)",
+      "detail": "Clinical overview",
+      "caption": "Hidradenitis suppurativa (HS) – Clinical overview",
+      "topicId": "t4",
+      "sectionId": "t4-sec-3",
+      "sectionTitle": "3. Related acne disorders"
+    },
+    {
+      "id": "photo_079",
+      "assetPath": "images/img_079.jpg",
+      "title": "Hives (Urticaria)",
+      "detail": "Raised well-defined erythematous wheals",
+      "caption": "Hives (Urticaria) – Raised well-defined erythematous wheals",
+      "topicId": "t5",
+      "sectionId": "t5-sec-1",
+      "sectionTitle": "1. Urticaria"
+    },
+    {
+      "id": "photo_080",
+      "assetPath": "images/img_080.jpg",
+      "title": "Urticaria",
+      "detail": "Transient wheals changing shape and location",
+      "caption": "Urticaria – Transient wheals changing shape and location",
+      "topicId": "t5",
+      "sectionId": "t5-sec-1",
+      "sectionTitle": "1. Urticaria"
+    },
+    {
+      "id": "photo_081",
+      "assetPath": "images/img_081.jpg",
+      "title": "Urticaria / Angioedema clinical presentation",
+      "detail": "1. Urticaria",
+      "caption": "Urticaria / Angioedema clinical presentation",
+      "topicId": "t5",
+      "sectionId": "t5-sec-1",
+      "sectionTitle": "1. Urticaria"
+    },
+    {
+      "id": "photo_082",
+      "assetPath": "images/img_082.jpg",
+      "title": "Angioedema of the lips",
+      "detail": "2. Angioedema",
+      "caption": "Angioedema of the lips",
+      "topicId": "t5",
+      "sectionId": "t5-sec-2",
+      "sectionTitle": "2. Angioedema"
+    },
+    {
+      "id": "photo_083",
+      "assetPath": "images/img_083.jpg",
+      "title": "Angioedema",
+      "detail": "Deeper subcutaneous and mucosal swelling",
+      "caption": "Angioedema – Deeper subcutaneous and mucosal swelling",
+      "topicId": "t5",
+      "sectionId": "t5-sec-2",
+      "sectionTitle": "2. Angioedema"
+    },
+    {
+      "id": "photo_084",
+      "assetPath": "images/img_084.jpg",
+      "title": "Angioedema",
+      "detail": "Emergency airway evaluation",
+      "caption": "Angioedema – Emergency airway evaluation",
+      "topicId": "t5",
+      "sectionId": "t5-sec-2",
+      "sectionTitle": "2. Angioedema"
+    },
+    {
+      "id": "photo_085",
+      "assetPath": "images/img_085.jpg",
+      "title": "A. Morbilliform (maculopapular) drug eruption",
+      "detail": "5. Common types of drug eruptions",
+      "caption": "A. Morbilliform (maculopapular) drug eruption",
+      "topicId": "t5",
+      "sectionId": "t5-sec-5",
+      "sectionTitle": "5. Common types of drug eruptions"
+    },
+    {
+      "id": "photo_086",
+      "assetPath": "images/img_086.jpg",
+      "title": "B. Urticarial drug eruption",
+      "detail": "NSAID-induced wheals",
+      "caption": "B. Urticarial drug eruption – NSAID-induced wheals",
+      "topicId": "t5",
+      "sectionId": "t5-sec-5",
+      "sectionTitle": "5. Common types of drug eruptions"
+    },
+    {
+      "id": "photo_087",
+      "assetPath": "images/img_087.jpg",
+      "title": "C. Fixed drug eruption (FDE)",
+      "detail": "Well-demarcated dusky plaque",
+      "caption": "C. Fixed drug eruption (FDE) – Well-demarcated dusky plaque",
+      "topicId": "t5",
+      "sectionId": "t5-sec-5",
+      "sectionTitle": "5. Common types of drug eruptions"
+    },
+    {
+      "id": "photo_088",
+      "assetPath": "images/img_088.jpg",
+      "title": "D. Drug-induced photosensitivity",
+      "detail": "Rash on sun-exposed areas",
+      "caption": "D. Drug-induced photosensitivity – Rash on sun-exposed areas",
+      "topicId": "t5",
+      "sectionId": "t5-sec-5",
+      "sectionTitle": "5. Common types of drug eruptions"
+    },
+    {
+      "id": "photo_089",
+      "assetPath": "images/img_089.jpg",
+      "title": "SJS/TEN",
+      "detail": "Atypical targetoid lesions",
+      "caption": "SJS/TEN – Atypical targetoid lesions",
+      "topicId": "t5",
+      "sectionId": "t5-sec-6",
+      "sectionTitle": "6. Severe cutaneous adverse drug reactions (SCARs)"
+    },
+    {
+      "id": "photo_090",
+      "assetPath": "images/img_090.jpg",
+      "title": "SJS/TEN",
+      "detail": "Severe mucocutaneous involvement",
+      "caption": "SJS/TEN – Severe mucocutaneous involvement",
+      "topicId": "t5",
+      "sectionId": "t5-sec-6",
+      "sectionTitle": "6. Severe cutaneous adverse drug reactions (SCARs)"
+    },
+    {
+      "id": "photo_091",
+      "assetPath": "images/img_091.jpg",
+      "title": "Toxic epidermal necrolysis",
+      "detail": "Extensive epidermal detachment",
+      "caption": "Toxic epidermal necrolysis – Extensive epidermal detachment",
+      "topicId": "t5",
+      "sectionId": "t5-sec-6",
+      "sectionTitle": "6. Severe cutaneous adverse drug reactions (SCARs)"
+    },
+    {
+      "id": "photo_092",
+      "assetPath": "images/img_092.jpg",
+      "title": "DRESS syndrome",
+      "detail": "Drug Reaction with Eosinophilia and Systemic Symptoms",
+      "caption": "DRESS syndrome – Drug Reaction with Eosinophilia and Systemic Symptoms",
+      "topicId": "t5",
+      "sectionId": "t5-sec-6",
+      "sectionTitle": "6. Severe cutaneous adverse drug reactions (SCARs)"
+    },
+    {
+      "id": "photo_093",
+      "assetPath": "images/img_093.jpg",
+      "title": "C. Acute generalized exanthematous pustulosis (AGEP)",
+      "detail": "6. Severe cutaneous adverse drug reactions (SCARs)",
+      "caption": "C. Acute generalized exanthematous pustulosis (AGEP)",
+      "topicId": "t5",
+      "sectionId": "t5-sec-6",
+      "sectionTitle": "6. Severe cutaneous adverse drug reactions (SCARs)"
+    },
+    {
+      "id": "photo_094",
+      "assetPath": "images/img_094.jpg",
+      "title": "Blistering disorders",
+      "detail": "Intraepidermal vs subepidermal blisters",
+      "caption": "Blistering disorders – Intraepidermal vs subepidermal blisters",
+      "topicId": "t6",
+      "sectionId": "t6-sec-1",
+      "sectionTitle": "1. Basic concepts"
+    },
+    {
+      "id": "photo_095",
+      "assetPath": "images/img_095.jpg",
+      "title": "Pemphigus vulgaris",
+      "detail": "Flaccid bullae and painful erosions",
+      "caption": "Pemphigus vulgaris – Flaccid bullae and painful erosions",
+      "topicId": "t6",
+      "sectionId": "t6-sec-2",
+      "sectionTitle": "2. Pemphigus vulgaris (PV)"
+    },
+    {
+      "id": "photo_096",
+      "assetPath": "images/img_096.jpg",
+      "title": "Pemphigus vulgaris",
+      "detail": "Oral mucosal erosions",
+      "caption": "Pemphigus vulgaris – Oral mucosal erosions",
+      "topicId": "t6",
+      "sectionId": "t6-sec-2",
+      "sectionTitle": "2. Pemphigus vulgaris (PV)"
+    },
+    {
+      "id": "photo_097",
+      "assetPath": "images/img_097.jpg",
+      "title": "Pemphigus vulgaris",
+      "detail": "Cutaneous erosions",
+      "caption": "Pemphigus vulgaris – Cutaneous erosions",
+      "topicId": "t6",
+      "sectionId": "t6-sec-2",
+      "sectionTitle": "2. Pemphigus vulgaris (PV)"
+    },
+    {
+      "id": "photo_098",
+      "assetPath": "images/img_098.jpg",
+      "title": "Nikolsky sign",
+      "detail": "positive",
+      "caption": "Nikolsky sign – positive",
+      "topicId": "t6",
+      "sectionId": "t6-sec-2",
+      "sectionTitle": "2. Pemphigus vulgaris (PV)"
+    },
+    {
+      "id": "photo_099",
+      "assetPath": "images/img_100.jpg",
+      "title": "Pemphigus vulgaris DIF",
+      "detail": "Intercellular fishnet/chicken-wire IgG pattern",
+      "caption": "Pemphigus vulgaris DIF – Intercellular fishnet/chicken-wire IgG pattern",
+      "topicId": "t6",
+      "sectionId": "t6-sec-2",
+      "sectionTitle": "2. Pemphigus vulgaris (PV)"
+    },
+    {
+      "id": "photo_100",
+      "assetPath": "images/img_101.jpg",
+      "title": "Bullous pemphigoid",
+      "detail": "Large tense bullae",
+      "caption": "Bullous pemphigoid – Large tense bullae",
+      "topicId": "t6",
+      "sectionId": "t6-sec-3",
+      "sectionTitle": "3. Bullous pemphigoid (BP)"
+    },
+    {
+      "id": "photo_101",
+      "assetPath": "images/img_102.jpg",
+      "title": "Bullous pemphigoid",
+      "detail": "Tense blisters on erythematous/urticarial base",
+      "caption": "Bullous pemphigoid – Tense blisters on erythematous/urticarial base",
+      "topicId": "t6",
+      "sectionId": "t6-sec-3",
+      "sectionTitle": "3. Bullous pemphigoid (BP)"
+    },
+    {
+      "id": "photo_102",
+      "assetPath": "images/img_103.jpg",
+      "title": "Bullous pemphigoid",
+      "detail": "Subepidermal tense bullae",
+      "caption": "Bullous pemphigoid – Subepidermal tense bullae",
+      "topicId": "t6",
+      "sectionId": "t6-sec-3",
+      "sectionTitle": "3. Bullous pemphigoid (BP)"
+    },
+    {
+      "id": "photo_103",
+      "assetPath": "images/img_104.jpg",
+      "title": "Bullous pemphigoid",
+      "detail": "Investigations and practical management",
+      "caption": "Bullous pemphigoid – Investigations and practical management",
+      "topicId": "t6",
+      "sectionId": "t6-sec-3",
+      "sectionTitle": "3. Bullous pemphigoid (BP)"
+    },
+    {
+      "id": "photo_104",
+      "assetPath": "images/img_105.jpg",
+      "title": "Dermatitis herpetiformis",
+      "detail": "Intensely itchy grouped vesicles on extensor surfaces",
+      "caption": "Dermatitis herpetiformis – Intensely itchy grouped vesicles on extensor surfaces",
+      "topicId": "t6",
+      "sectionId": "t6-sec-5",
+      "sectionTitle": "5. Dermatitis herpetiformis (DH)"
+    },
+    {
+      "id": "photo_105",
+      "assetPath": "images/img_106.jpg",
+      "title": "Dermatitis herpetiformis",
+      "detail": "Extraintestinal manifestation of celiac disease",
+      "caption": "Dermatitis herpetiformis – Extraintestinal manifestation of celiac disease",
+      "topicId": "t6",
+      "sectionId": "t6-sec-5",
+      "sectionTitle": "5. Dermatitis herpetiformis (DH)"
+    },
+    {
+      "id": "photo_106",
+      "assetPath": "images/img_107.jpg",
+      "title": "Dermatitis herpetiformis",
+      "detail": "Symmetrical extensor papulovesicles and excoriations",
+      "caption": "Dermatitis herpetiformis – Symmetrical extensor papulovesicles and excoriations",
+      "topicId": "t6",
+      "sectionId": "t6-sec-5",
+      "sectionTitle": "5. Dermatitis herpetiformis (DH)"
+    },
+    {
+      "id": "photo_107",
+      "assetPath": "images/img_108.jpg",
+      "title": "Dermatitis herpetiformis",
+      "detail": "Granular IgA deposition at dermal papillae",
+      "caption": "Dermatitis herpetiformis – Granular IgA deposition at dermal papillae",
+      "topicId": "t6",
+      "sectionId": "t6-sec-5",
+      "sectionTitle": "5. Dermatitis herpetiformis (DH)"
+    },
+    {
+      "id": "photo_108",
+      "assetPath": "images/img_109.jpg",
+      "title": "Linear IgA bullous dermatosis",
+      "detail": "String-of-pearls bullae",
+      "caption": "Linear IgA bullous dermatosis – String-of-pearls bullae",
+      "topicId": "t6",
+      "sectionId": "t6-sec-6",
+      "sectionTitle": "6. Linear IgA bullous dermatosis"
+    },
+    {
+      "id": "photo_109",
+      "assetPath": "images/img_110.jpg",
+      "title": "Epidermolysis bullosa (EB)",
+      "detail": "Skin fragility and trauma-induced blistering",
+      "caption": "Epidermolysis bullosa (EB) – Skin fragility and trauma-induced blistering",
+      "topicId": "t6",
+      "sectionId": "t6-sec-7",
+      "sectionTitle": "7. Epidermolysis bullosa (EB)"
+    },
+    {
+      "id": "photo_110",
+      "assetPath": "images/img_111.jpg",
+      "title": "Depigmentation",
+      "detail": "Complete loss of melanin (vitiligo)",
+      "caption": "Depigmentation – Complete loss of melanin (vitiligo)",
+      "topicId": "t7",
+      "sectionId": "t7-sec-1",
+      "sectionTitle": "1. Basic classification"
+    },
+    {
+      "id": "photo_111",
+      "assetPath": "images/img_112.jpg",
+      "title": "Hypopigmentation",
+      "detail": "Reduced pigmentation (pityriasis versicolor)",
+      "caption": "Hypopigmentation – Reduced pigmentation (pityriasis versicolor)",
+      "topicId": "t7",
+      "sectionId": "t7-sec-1",
+      "sectionTitle": "1. Basic classification"
+    },
+    {
+      "id": "photo_112",
+      "assetPath": "images/img_113.jpg",
+      "title": "Hyperpigmentation",
+      "detail": "Increased pigmentation (melasma)",
+      "caption": "Hyperpigmentation – Increased pigmentation (melasma)",
+      "topicId": "t7",
+      "sectionId": "t7-sec-1",
+      "sectionTitle": "1. Basic classification"
+    },
+    {
+      "id": "photo_113",
+      "assetPath": "images/img_114.jpg",
+      "title": "Vitiligo",
+      "detail": "Milky-white or chalk-white depigmented patches",
+      "caption": "Vitiligo – Milky-white or chalk-white depigmented patches",
+      "topicId": "t7",
+      "sectionId": "t7-sec-2",
+      "sectionTitle": "2. Vitiligo"
+    },
+    {
+      "id": "photo_114",
+      "assetPath": "images/img_115.jpg",
+      "title": "Vitiligo",
+      "detail": "Well-defined borders without scale",
+      "caption": "Vitiligo – Well-defined borders without scale",
+      "topicId": "t7",
+      "sectionId": "t7-sec-2",
+      "sectionTitle": "2. Vitiligo"
+    },
+    {
+      "id": "photo_115",
+      "assetPath": "images/img_116.jpg",
+      "title": "Common Vitiligo",
+      "detail": "Symmetrical acral/facial distribution",
+      "caption": "Common Vitiligo – Symmetrical acral/facial distribution",
+      "topicId": "t7",
+      "sectionId": "t7-sec-2",
+      "sectionTitle": "2. Vitiligo"
+    },
+    {
+      "id": "photo_116",
+      "assetPath": "images/img_113.jpg",
+      "title": "Melasma",
+      "detail": "Symmetrical hyperpigmentation on sun-exposed facial skin",
+      "caption": "Melasma – Symmetrical hyperpigmentation on sun-exposed facial skin",
+      "topicId": "t7",
+      "sectionId": "t7-sec-3",
+      "sectionTitle": "3. Melasma"
+    },
+    {
+      "id": "photo_117",
+      "assetPath": "images/img_117.jpg",
+      "title": "Melasma",
+      "detail": "Malar and centrofacial distribution",
+      "caption": "Melasma – Malar and centrofacial distribution",
+      "topicId": "t7",
+      "sectionId": "t7-sec-3",
+      "sectionTitle": "3. Melasma"
+    },
+    {
+      "id": "photo_118",
+      "assetPath": "images/img_118.jpg",
+      "title": "Melasma",
+      "detail": "Hyperpigmentation of the face and neck",
+      "caption": "Melasma – Hyperpigmentation of the face and neck",
+      "topicId": "t7",
+      "sectionId": "t7-sec-3",
+      "sectionTitle": "3. Melasma"
+    },
+    {
+      "id": "photo_119",
+      "assetPath": "images/img_119.jpg",
+      "title": "Post-inflammatory hyperpigmentation (PIH)",
+      "detail": "4. Post-inflammatory hyperpigmentation (PIH)",
+      "caption": "Post-inflammatory hyperpigmentation (PIH)",
+      "topicId": "t7",
+      "sectionId": "t7-sec-4",
+      "sectionTitle": "4. Post-inflammatory hyperpigmentation (PIH)"
+    },
+    {
+      "id": "photo_120",
+      "assetPath": "images/img_120.jpg",
+      "title": "Pityriasis versicolor",
+      "detail": "Hypo- and hyperpigmented macules with fine scale",
+      "caption": "Pityriasis versicolor – Hypo- and hyperpigmented macules with fine scale",
+      "topicId": "t7",
+      "sectionId": "t7-sec-5",
+      "sectionTitle": "5. Pityriasis versicolor (Tinea versicolor)"
+    },
+    {
+      "id": "photo_121",
+      "assetPath": "images/img_121.jpg",
+      "title": "Pityriasis versicolor",
+      "detail": "Upper trunk distribution",
+      "caption": "Pityriasis versicolor – Upper trunk distribution",
+      "topicId": "t7",
+      "sectionId": "t7-sec-5",
+      "sectionTitle": "5. Pityriasis versicolor (Tinea versicolor)"
+    },
+    {
+      "id": "photo_122",
+      "assetPath": "images/img_122.jpg",
+      "title": "Pityriasis versicolor",
+      "detail": "Fine branny scale",
+      "caption": "Pityriasis versicolor – Fine branny scale",
+      "topicId": "t7",
+      "sectionId": "t7-sec-5",
+      "sectionTitle": "5. Pityriasis versicolor (Tinea versicolor)"
+    },
+    {
+      "id": "photo_123",
+      "assetPath": "images/img_123.jpg",
+      "title": "Tinea versicolor KOH preparation",
+      "detail": "Spaghetti and meatballs",
+      "caption": "Tinea versicolor KOH preparation – Spaghetti and meatballs",
+      "topicId": "t7",
+      "sectionId": "t7-sec-5",
+      "sectionTitle": "5. Pityriasis versicolor (Tinea versicolor)"
+    },
+    {
+      "id": "photo_124",
+      "assetPath": "images/img_124.jpg",
+      "title": "Albinism",
+      "detail": "Generalized hypopigmentation of skin and hair",
+      "caption": "Albinism – Generalized hypopigmentation of skin and hair",
+      "topicId": "t7",
+      "sectionId": "t7-sec-6",
+      "sectionTitle": "6. Albinism"
+    },
+    {
+      "id": "photo_125",
+      "assetPath": "images/img_125.jpg",
+      "title": "B. Pityriasis alba",
+      "detail": "Ill-defined pale slightly scaly patches on cheeks",
+      "caption": "B. Pityriasis alba – Ill-defined pale slightly scaly patches on cheeks",
+      "topicId": "t7",
+      "sectionId": "t7-sec-7",
+      "sectionTitle": "7. Other important disorders"
+    },
+    {
+      "id": "photo_126",
+      "assetPath": "images/img_126.jpg",
+      "title": "C. Nevus depigmentosus",
+      "detail": "Congenital localized hypopigmented patch",
+      "caption": "C. Nevus depigmentosus – Congenital localized hypopigmented patch",
+      "topicId": "t7",
+      "sectionId": "t7-sec-7",
+      "sectionTitle": "7. Other important disorders"
+    },
+    {
+      "id": "photo_127",
+      "assetPath": "images/img_127.jpg",
+      "title": "D. Café-au-lait macules",
+      "detail": "Uniformly light-brown macules",
+      "caption": "D. Café-au-lait macules – Uniformly light-brown macules",
+      "topicId": "t7",
+      "sectionId": "t7-sec-7",
+      "sectionTitle": "7. Other important disorders"
+    },
+    {
+      "id": "photo_128",
+      "assetPath": "images/img_128.jpg",
+      "title": "Non-scarring alopecia",
+      "detail": "Hair follicles are preserved; regrowth is possible",
+      "caption": "Non-scarring alopecia – Hair follicles are preserved; regrowth is possible",
+      "topicId": "t8",
+      "sectionId": "t8-sec-1",
+      "sectionTitle": "1. Basic classification of alopecia"
+    },
+    {
+      "id": "photo_129",
+      "assetPath": "images/img_129.jpg",
+      "title": "Scarring alopecia",
+      "detail": "Follicles are destroyed and replaced by fibrosis",
+      "caption": "Scarring alopecia – Follicles are destroyed and replaced by fibrosis",
+      "topicId": "t8",
+      "sectionId": "t8-sec-1",
+      "sectionTitle": "1. Basic classification of alopecia"
+    },
+    {
+      "id": "photo_130",
+      "assetPath": "images/img_128.jpg",
+      "title": "Alopecia areata",
+      "detail": "Smooth well-defined round bald patches",
+      "caption": "Alopecia areata – Smooth well-defined round bald patches",
+      "topicId": "t8",
+      "sectionId": "t8-sec-2",
+      "sectionTitle": "2. Alopecia areata"
+    },
+    {
+      "id": "photo_131",
+      "assetPath": "images/img_130.jpg",
+      "title": "Trichoscopy in Alopecia Areata",
+      "detail": "Exclamation-mark hairs",
+      "caption": "Trichoscopy in Alopecia Areata – Exclamation-mark hairs",
+      "topicId": "t8",
+      "sectionId": "t8-sec-2",
+      "sectionTitle": "2. Alopecia areata"
+    },
+    {
+      "id": "photo_132",
+      "assetPath": "images/img_131.jpg",
+      "title": "Alopecia areata",
+      "detail": "Nail pitting",
+      "caption": "Alopecia areata – Nail pitting",
+      "topicId": "t8",
+      "sectionId": "t8-sec-2",
+      "sectionTitle": "2. Alopecia areata"
+    },
+    {
+      "id": "photo_133",
+      "assetPath": "images/img_132.jpg",
+      "title": "Androgenetic alopecia",
+      "detail": "Male pattern bitemporal and vertex thinning",
+      "caption": "Androgenetic alopecia – Male pattern bitemporal and vertex thinning",
+      "topicId": "t8",
+      "sectionId": "t8-sec-3",
+      "sectionTitle": "3. Androgenetic alopecia"
+    },
+    {
+      "id": "photo_134",
+      "assetPath": "images/img_133.jpg",
+      "title": "Androgenetic alopecia",
+      "detail": "Female pattern widening of central part",
+      "caption": "Androgenetic alopecia – Female pattern widening of central part",
+      "topicId": "t8",
+      "sectionId": "t8-sec-3",
+      "sectionTitle": "3. Androgenetic alopecia"
+    },
+    {
+      "id": "photo_135",
+      "assetPath": "images/img_134.jpg",
+      "title": "Androgenetic alopecia",
+      "detail": "Follicular miniaturization overview",
+      "caption": "Androgenetic alopecia – Follicular miniaturization overview",
+      "topicId": "t8",
+      "sectionId": "t8-sec-3",
+      "sectionTitle": "3. Androgenetic alopecia"
+    },
+    {
+      "id": "photo_136",
+      "assetPath": "images/img_135.jpg",
+      "title": "Telogen effluvium",
+      "detail": "Diffuse non-scarring hair shedding",
+      "caption": "Telogen effluvium – Diffuse non-scarring hair shedding",
+      "topicId": "t8",
+      "sectionId": "t8-sec-4",
+      "sectionTitle": "4. Telogen effluvium"
+    },
+    {
+      "id": "photo_137",
+      "assetPath": "images/img_136.jpg",
+      "title": "Tinea capitis",
+      "detail": "Patchy scaly hair loss with broken hairs",
+      "caption": "Tinea capitis – Patchy scaly hair loss with broken hairs",
+      "topicId": "t8",
+      "sectionId": "t8-sec-6",
+      "sectionTitle": "6. Tinea capitis"
+    },
+    {
+      "id": "photo_138",
+      "assetPath": "images/img_137.jpg",
+      "title": "Tinea capitis",
+      "detail": "Black dots and scalp scaling",
+      "caption": "Tinea capitis – Black dots and scalp scaling",
+      "topicId": "t8",
+      "sectionId": "t8-sec-6",
+      "sectionTitle": "6. Tinea capitis"
+    },
+    {
+      "id": "photo_139",
+      "assetPath": "images/img_138.jpg",
+      "title": "Tinea capitis",
+      "detail": "Management in childhood and kerion",
+      "caption": "Tinea capitis – Management in childhood and kerion",
+      "topicId": "t8",
+      "sectionId": "t8-sec-6",
+      "sectionTitle": "6. Tinea capitis"
+    },
+    {
+      "id": "photo_140",
+      "assetPath": "images/img_139.jpg",
+      "title": "Trichotillomania",
+      "detail": "Irregular patches with broken hairs of different lengths",
+      "caption": "Trichotillomania – Irregular patches with broken hairs of different lengths",
+      "topicId": "t8",
+      "sectionId": "t8-sec-7",
+      "sectionTitle": "7. Other important hair disorders"
+    },
+    {
+      "id": "photo_141",
+      "assetPath": "images/img_140.jpg",
+      "title": "Traction alopecia",
+      "detail": "Frontal and temporal hairline thinning with fringe sign",
+      "caption": "Traction alopecia – Frontal and temporal hairline thinning with fringe sign",
+      "topicId": "t8",
+      "sectionId": "t8-sec-7",
+      "sectionTitle": "7. Other important hair disorders"
+    },
+    {
+      "id": "photo_142",
+      "assetPath": "images/img_141.jpg",
+      "title": "Basic nail anatomy",
+      "detail": "8. Basic nail anatomy",
+      "caption": "Basic nail anatomy",
+      "topicId": "t8",
+      "sectionId": "t8-sec-8",
+      "sectionTitle": "8. Basic nail anatomy"
+    },
+    {
+      "id": "photo_143",
+      "assetPath": "images/img_142.jpg",
+      "title": "A. Nail pitting",
+      "detail": "Small depressions on the nail plate",
+      "caption": "A. Nail pitting – Small depressions on the nail plate",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_144",
+      "assetPath": "images/img_143.jpg",
+      "title": "B. Onycholysis",
+      "detail": "Separation of the nail plate from the nail bed",
+      "caption": "B. Onycholysis – Separation of the nail plate from the nail bed",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_145",
+      "assetPath": "images/img_144.jpg",
+      "title": "C. Subungual hyperkeratosis",
+      "detail": "Accumulation of keratin beneath the nail plate",
+      "caption": "C. Subungual hyperkeratosis – Accumulation of keratin beneath the nail plate",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_146",
+      "assetPath": "images/img_145.jpg",
+      "title": "D. Beau's lines",
+      "detail": "Transverse depressions across the nail plate",
+      "caption": "D. Beau's lines – Transverse depressions across the nail plate",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_147",
+      "assetPath": "images/img_146.jpg",
+      "title": "E. Clubbing",
+      "detail": "Loss of normal nail-fold angle and Schamroth sign",
+      "caption": "E. Clubbing – Loss of normal nail-fold angle and Schamroth sign",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_148",
+      "assetPath": "images/img_147.jpg",
+      "title": "F. Koilonychia (spoon nails)",
+      "detail": "Concave spoon-shaped nails",
+      "caption": "F. Koilonychia (spoon nails) – Concave spoon-shaped nails",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_149",
+      "assetPath": "images/img_148.jpg",
+      "title": "G. Leukonychia",
+      "detail": "White discoloration of the nail",
+      "caption": "G. Leukonychia – White discoloration of the nail",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_150",
+      "assetPath": "images/img_149.jpg",
+      "title": "H. Pseudomonas nail infection",
+      "detail": "Green nail discoloration",
+      "caption": "H. Pseudomonas nail infection – Green nail discoloration",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_151",
+      "assetPath": "images/img_150.jpg",
+      "title": "I. Paronychia",
+      "detail": "Inflammation and infection of the nail folds",
+      "caption": "I. Paronychia – Inflammation and infection of the nail folds",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_152",
+      "assetPath": "images/img_151.jpg",
+      "title": "J. Onychomycosis",
+      "detail": "Thickened yellow discolored nail",
+      "caption": "J. Onychomycosis – Thickened yellow discolored nail",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_153",
+      "assetPath": "images/img_152.jpg",
+      "title": "J. Onychomycosis",
+      "detail": "Subungual debris and crumbling nail",
+      "caption": "J. Onychomycosis – Subungual debris and crumbling nail",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_154",
+      "assetPath": "images/img_153.jpg",
+      "title": "J. Onychomycosis",
+      "detail": "Onycholysis and nail unit involvement",
+      "caption": "J. Onychomycosis – Onycholysis and nail unit involvement",
+      "topicId": "t8",
+      "sectionId": "t8-sec-9",
+      "sectionTitle": "9. Common nail abnormalities"
+    },
+    {
+      "id": "photo_155",
+      "assetPath": "images/img_154.jpg",
+      "title": "Terry's nails",
+      "detail": "Systemic nail associations",
+      "caption": "Terry's nails – Systemic nail associations",
+      "topicId": "t8",
+      "sectionId": "t8-sec-10",
+      "sectionTitle": "10. Nail changes & systemic disease"
+    },
+    {
+      "id": "photo_156",
+      "assetPath": "images/img_155.jpg",
+      "title": "Lindsay's (half-and-half) nails",
+      "detail": "Chronic kidney disease",
+      "caption": "Lindsay's (half-and-half) nails – Chronic kidney disease",
+      "topicId": "t8",
+      "sectionId": "t8-sec-10",
+      "sectionTitle": "10. Nail changes & systemic disease"
+    },
+    {
+      "id": "photo_157",
+      "assetPath": "images/img_156.jpg",
+      "title": "Muehrcke's lines",
+      "detail": "Paired transverse white bands in hypoalbuminemia",
+      "caption": "Muehrcke's lines – Paired transverse white bands in hypoalbuminemia",
+      "topicId": "t8",
+      "sectionId": "t8-sec-10",
+      "sectionTitle": "10. Nail changes & systemic disease"
+    },
+    {
+      "id": "photo_158",
+      "assetPath": "images/img_157.jpg",
+      "title": "Impetigo",
+      "detail": "Honey-colored crusts",
+      "caption": "Impetigo – Honey-colored crusts",
+      "topicId": "t9",
+      "sectionId": "t9-sec-1",
+      "sectionTitle": "1. Bacterial infections"
+    },
+    {
+      "id": "photo_159",
+      "assetPath": "images/img_158.jpg",
+      "title": "Folliculitis",
+      "detail": "Small follicle-centered pustules with surrounding erythema",
+      "caption": "Folliculitis – Small follicle-centered pustules with surrounding erythema",
+      "topicId": "t9",
+      "sectionId": "t9-sec-1",
+      "sectionTitle": "1. Bacterial infections"
+    },
+    {
+      "id": "photo_160",
+      "assetPath": "images/img_159.jpg",
+      "title": "Furuncle (boil) and carbuncle",
+      "detail": "1. Bacterial infections",
+      "caption": "Furuncle (boil) and carbuncle",
+      "topicId": "t9",
+      "sectionId": "t9-sec-1",
+      "sectionTitle": "1. Bacterial infections"
+    },
+    {
+      "id": "photo_161",
+      "assetPath": "images/img_160.jpg",
+      "title": "Erysipelas",
+      "detail": "Bright-red, raised, sharply demarcated plaque",
+      "caption": "Erysipelas – Bright-red, raised, sharply demarcated plaque",
+      "topicId": "t9",
+      "sectionId": "t9-sec-1",
+      "sectionTitle": "1. Bacterial infections"
+    },
+    {
+      "id": "photo_162",
+      "assetPath": "images/img_161.jpg",
+      "title": "Cellulitis",
+      "detail": "Diffuse, warm, tender, swollen erythema with ill-defined borders",
+      "caption": "Cellulitis – Diffuse, warm, tender, swollen erythema with ill-defined borders",
+      "topicId": "t9",
+      "sectionId": "t9-sec-1",
+      "sectionTitle": "1. Bacterial infections"
+    },
+    {
+      "id": "photo_163",
+      "assetPath": "images/img_162.jpg",
+      "title": "Tinea corporis",
+      "detail": "Annular scaly plaque with active border",
+      "caption": "Tinea corporis – Annular scaly plaque with active border",
+      "topicId": "t9",
+      "sectionId": "t9-sec-2",
+      "sectionTitle": "2. Fungal infections — Dermatophytosis (Tinea)"
+    },
+    {
+      "id": "photo_164",
+      "assetPath": "images/img_163.jpg",
+      "title": "Tinea cruris",
+      "detail": "Groin erythematous scaly rash",
+      "caption": "Tinea cruris – Groin erythematous scaly rash",
+      "topicId": "t9",
+      "sectionId": "t9-sec-2",
+      "sectionTitle": "2. Fungal infections — Dermatophytosis (Tinea)"
+    },
+    {
+      "id": "photo_165",
+      "assetPath": "images/img_164.jpg",
+      "title": "Tinea pedis",
+      "detail": "Interdigital scaling and maceration",
+      "caption": "Tinea pedis – Interdigital scaling and maceration",
+      "topicId": "t9",
+      "sectionId": "t9-sec-2",
+      "sectionTitle": "2. Fungal infections — Dermatophytosis (Tinea)"
+    },
+    {
+      "id": "photo_166",
+      "assetPath": "images/img_165.jpg",
+      "title": "Cutaneous candidiasis",
+      "detail": "Bright-red macerated plaques with satellite pustules",
+      "caption": "Cutaneous candidiasis – Bright-red macerated plaques with satellite pustules",
+      "topicId": "t9",
+      "sectionId": "t9-sec-3",
+      "sectionTitle": "3. Yeast infections"
+    },
+    {
+      "id": "photo_167",
+      "assetPath": "images/img_166.jpg",
+      "title": "Pityriasis (Tinea) versicolor",
+      "detail": "Hypo- and hyperpigmented macules with fine powdery scale",
+      "caption": "Pityriasis (Tinea) versicolor – Hypo- and hyperpigmented macules with fine powdery scale",
+      "topicId": "t9",
+      "sectionId": "t9-sec-3",
+      "sectionTitle": "3. Yeast infections"
+    },
+    {
+      "id": "photo_168",
+      "assetPath": "images/img_167.jpg",
+      "title": "Herpes simplex (HSV-1/HSV-2)",
+      "detail": "Painful grouped vesicles on an erythematous base",
+      "caption": "Herpes simplex (HSV-1/HSV-2) – Painful grouped vesicles on an erythematous base",
+      "topicId": "t9",
+      "sectionId": "t9-sec-4",
+      "sectionTitle": "4. Viral skin infections"
+    },
+    {
+      "id": "photo_169",
+      "assetPath": "images/img_168.jpg",
+      "title": "Herpes zoster (shingles)",
+      "detail": "Unilateral dermatomal grouped vesicles",
+      "caption": "Herpes zoster (shingles) – Unilateral dermatomal grouped vesicles",
+      "topicId": "t9",
+      "sectionId": "t9-sec-4",
+      "sectionTitle": "4. Viral skin infections"
+    },
+    {
+      "id": "photo_170",
+      "assetPath": "images/img_170.jpg",
+      "title": "Viral warts (HPV)",
+      "detail": "Hyperkeratotic papules with rough surface",
+      "caption": "Viral warts (HPV) – Hyperkeratotic papules with rough surface",
+      "topicId": "t9",
+      "sectionId": "t9-sec-4",
+      "sectionTitle": "4. Viral skin infections"
+    },
+    {
+      "id": "photo_171",
+      "assetPath": "images/img_171.jpg",
+      "title": "Scabies",
+      "detail": "Burrows in finger webs and nocturnal itching",
+      "caption": "Scabies – Burrows in finger webs and nocturnal itching",
+      "topicId": "t9",
+      "sectionId": "t9-sec-5",
+      "sectionTitle": "5. Parasitic infestations"
+    },
+    {
+      "id": "photo_172",
+      "assetPath": "images/img_172.jpg",
+      "title": "Pediculosis (lice)",
+      "detail": "Nits firmly attached to hair shafts",
+      "caption": "Pediculosis (lice) – Nits firmly attached to hair shafts",
+      "topicId": "t9",
+      "sectionId": "t9-sec-5",
+      "sectionTitle": "5. Parasitic infestations"
+    },
+    {
+      "id": "photo_190",
+      "assetPath": "images/img_190.jpg",
+      "title": "Ecthyma",
+      "detail": "Thick adherent crust over a punched-out ulcer extending into the dermis",
+      "caption": "Ecthyma – Punched-out ulcer beneath thick adherent crust",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-1",
+      "sectionTitle": "1. Additional bacterial skin infections"
+    },
+    {
+      "id": "photo_191",
+      "assetPath": "images/img_191.jpg",
+      "title": "Erythrasma",
+      "detail": "Well-defined reddish-brown patches with coral-pink/red fluorescence on Wood's lamp (Corynebacterium minutissimum)",
+      "caption": "Erythrasma – Reddish-brown patches with coral-red Wood's lamp fluorescence",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-1",
+      "sectionTitle": "1. Additional bacterial skin infections"
+    },
+    {
+      "id": "photo_192",
+      "assetPath": "images/img_192.jpg",
+      "title": "Pitted keratolysis",
+      "detail": "Multiple small crater-like pits on weight-bearing plantar surfaces with strong foot odor",
+      "caption": "Pitted keratolysis – Multiple small crater-like pits on plantar surfaces",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-1",
+      "sectionTitle": "1. Additional bacterial skin infections"
+    },
+    {
+      "id": "photo_193",
+      "assetPath": "images/img_193.jpg",
+      "title": "Hot-tub folliculitis",
+      "detail": "Follicular papules and pustules caused by Pseudomonas aeruginosa under swimsuit-covered areas",
+      "caption": "Hot-tub folliculitis – Pseudomonas aeruginosa follicular papules and pustules",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-1",
+      "sectionTitle": "1. Additional bacterial skin infections"
+    },
+    {
+      "id": "photo_194",
+      "assetPath": "images/img_194.jpg",
+      "title": "Erysipeloid",
+      "detail": "Painful, well-demarcated violaceous lesion on fingers or hands (Erysipelothrix rhusiopathiae)",
+      "caption": "Erysipeloid – Violaceous occupational lesion in fish/meat handlers",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-1",
+      "sectionTitle": "1. Additional bacterial skin infections"
+    },
+    {
+      "id": "photo_195",
+      "assetPath": "images/img_195.jpg",
+      "title": "Sporotrichosis",
+      "detail": "Ascending subcutaneous nodules along lymphatic channels after thorn injury (Sporothrix schenckii)",
+      "caption": "Sporotrichosis – Lymphocutaneous ascending nodules",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-2",
+      "sectionTitle": "2. Additional fungal infections"
+    },
+    {
+      "id": "photo_196",
+      "assetPath": "images/img_196.jpg",
+      "title": "Chromoblastomycosis",
+      "detail": "Slowly progressive verrucous, cauliflower-like plaques with sclerotic Medlar bodies on histology",
+      "caption": "Chromoblastomycosis – Verrucous cauliflower-like plaques",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-2",
+      "sectionTitle": "2. Additional fungal infections"
+    },
+    {
+      "id": "photo_197",
+      "assetPath": "images/img_197.jpg",
+      "title": "Mycetoma (Madura foot)",
+      "detail": "Classic triad: swelling + multiple draining sinuses + grains, usually on the foot",
+      "caption": "Mycetoma (Madura foot) – Swelling, draining sinuses, and grains",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-2",
+      "sectionTitle": "2. Additional fungal infections"
+    },
+    {
+      "id": "photo_198",
+      "assetPath": "images/img_198.jpg",
+      "title": "Cutaneous anthrax",
+      "detail": "Painless black eschar with marked disproportionate surrounding edema (Bacillus anthracis)",
+      "caption": "Cutaneous anthrax – Painless black eschar with marked edema",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-3",
+      "sectionTitle": "3. Other important skin infections"
+    },
+    {
+      "id": "photo_199",
+      "assetPath": "images/img_199.jpg",
+      "title": "Cutaneous larva migrans",
+      "detail": "Intensely itchy, raised, winding serpiginous track from animal hookworm larvae (Ancylostoma braziliense)",
+      "caption": "Cutaneous larva migrans – Migrating serpiginous track",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-3",
+      "sectionTitle": "3. Other important skin infections"
+    },
+    {
+      "id": "photo_200",
+      "assetPath": "images/img_200.jpg",
+      "title": "Myiasis (Furuncular)",
+      "detail": "Boil-like nodule with a central breathing pore caused by fly larvae",
+      "caption": "Myiasis – Furuncular nodule with central breathing pore",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-3",
+      "sectionTitle": "3. Other important skin infections"
+    },
+    {
+      "id": "photo_201",
+      "assetPath": "images/img_201.jpg",
+      "title": "Tungiasis",
+      "detail": "Small white-yellow papule/nodule with a central black dot around toes and soles (Tunga penetrans)",
+      "caption": "Tungiasis – White-yellow papule with central black dot",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-3",
+      "sectionTitle": "3. Other important skin infections"
+    },
+    {
+      "id": "photo_202",
+      "assetPath": "images/img_202.jpg",
+      "title": "Leprosy (Hansen disease)",
+      "detail": "Hypopigmented or reddish skin patch with sensory loss and peripheral nerve involvement (Mycobacterium leprae)",
+      "caption": "Leprosy (Hansen disease) – Hypoesthetic skin lesion",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4a",
+      "sectionTitle": "4A. Leprosy (Hansen disease)"
+    },
+    {
+      "id": "photo_203",
+      "assetPath": "images/img_203.jpg",
+      "title": "Leprosy — Ridley–Jopling spectrum",
+      "detail": "Immunologic spectrum from localized Tuberculoid (TT) to widespread Lepromatous (LL) leprosy",
+      "caption": "Leprosy – Ridley–Jopling clinical spectrum",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4a",
+      "sectionTitle": "4A. Leprosy (Hansen disease)"
+    },
+    {
+      "id": "photo_204",
+      "assetPath": "images/img_204.jpg",
+      "title": "Borderline leprosy",
+      "detail": "Intermediate borderline forms (BT, BB, BL) between tuberculoid and lepromatous poles; immunologically unstable",
+      "caption": "Borderline leprosy – Intermediate clinical lesions",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4a",
+      "sectionTitle": "4A. Leprosy (Hansen disease)"
+    },
+    {
+      "id": "photo_205",
+      "assetPath": "images/img_205.jpg",
+      "title": "Leonine facies (Lepromatous leprosy)",
+      "detail": "Diffuse facial skin thickening, nodules, and madarosis (loss of eyebrows and eyelashes) in advanced LL",
+      "caption": "Leonine facies – Advanced lepromatous leprosy",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4a",
+      "sectionTitle": "4A. Leprosy (Hansen disease)"
+    },
+    {
+      "id": "photo_206",
+      "assetPath": "images/img_206.jpg",
+      "title": "Type 1 leprosy reaction (Reversal)",
+      "detail": "Cell-mediated acute inflammation of existing borderline lesions with risk of neuritis",
+      "caption": "Type 1 reversal reaction – Inflamed existing borderline lesions",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4a",
+      "sectionTitle": "4A. Leprosy (Hansen disease)"
+    },
+    {
+      "id": "photo_207",
+      "assetPath": "images/img_207.jpg",
+      "title": "Type 2 leprosy reaction (ENL)",
+      "detail": "Erythema nodosum leprosum: immune-complex crops of painful erythematous subcutaneous nodules with fever in BL/LL",
+      "caption": "Type 2 reaction (ENL) – Painful erythematous nodules + systemic symptoms",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4a",
+      "sectionTitle": "4A. Leprosy (Hansen disease)"
+    },
+    {
+      "id": "photo_208",
+      "assetPath": "images/img_208.jpg",
+      "title": "Lupus vulgaris (Diascopy)",
+      "detail": "Diascopy and dermatoscopy showing classic 'apple-jelly' nodules in cutaneous tuberculosis",
+      "caption": "Lupus vulgaris – Apple-jelly nodules on diascopy",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4b",
+      "sectionTitle": "4B. Cutaneous tuberculosis"
+    },
+    {
+      "id": "photo_209",
+      "assetPath": "images/img_209.jpg",
+      "title": "Lupus vulgaris plaque",
+      "detail": "Slowly progressive reddish-brown plaque on face/neck; risk of scarring and SCC transformation",
+      "caption": "Lupus vulgaris – Slowly enlarging reddish-brown facial plaque",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4b",
+      "sectionTitle": "4B. Cutaneous tuberculosis"
+    },
+    {
+      "id": "photo_210",
+      "assetPath": "images/img_210.jpg",
+      "title": "Scrofuloderma",
+      "detail": "Direct extension from underlying cervical lymph-node/bone TB causing ulcers, draining sinuses, and cord-like scars",
+      "caption": "Scrofuloderma – Ulcers and draining sinuses over lymph nodes",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4b",
+      "sectionTitle": "4B. Cutaneous tuberculosis"
+    },
+    {
+      "id": "photo_211",
+      "assetPath": "images/img_211.jpg",
+      "title": "Tuberculosis verrucosa cutis",
+      "detail": "Chronic painless warty/verrucous plaque from exogenous inoculation in a previously sensitized host",
+      "caption": "Tuberculosis verrucosa cutis – Chronic warty plaque",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4b",
+      "sectionTitle": "4B. Cutaneous tuberculosis"
+    },
+    {
+      "id": "photo_212",
+      "assetPath": "images/img_212.jpg",
+      "title": "Tuberculosis cutis orificialis",
+      "detail": "Painful ulcers around natural body openings in advanced internal TB with poor immunity",
+      "caption": "Tuberculosis cutis orificialis – Painful periorificial ulcers",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4b",
+      "sectionTitle": "4B. Cutaneous tuberculosis"
+    },
+    {
+      "id": "photo_213",
+      "assetPath": "images/img_213.jpg",
+      "title": "Acute miliary tuberculosis of the skin",
+      "detail": "Widespread papules, pustules, or necrotic lesions from hematogenous dissemination in severe immunocompromise",
+      "caption": "Acute miliary TB – Disseminated cutaneous lesions",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4b",
+      "sectionTitle": "4B. Cutaneous tuberculosis"
+    },
+    {
+      "id": "photo_214",
+      "assetPath": "images/img_214.jpg",
+      "title": "Mycobacterium marinum",
+      "detail": "Fish-tank/aquarium-associated papules or nodules with possible sporotrichoid lymphatic spread",
+      "caption": "M. marinum – Aquarium-associated nodules",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4c",
+      "sectionTitle": "4C. Atypical mycobacterial infections"
+    },
+    {
+      "id": "photo_215",
+      "assetPath": "images/img_215.jpg",
+      "title": "Buruli ulcer (M. ulcerans)",
+      "detail": "Chronic painless progressive ulcer with characteristic undermined edges caused by mycolactone toxin",
+      "caption": "Buruli ulcer (M. ulcerans) – Painless ulcer with undermined edges",
+      "topicId": "t9b",
+      "sectionId": "t9b-sec-4c",
+      "sectionTitle": "4C. Atypical mycobacterial infections"
+    },
+    {
+      "id": "photo_173",
+      "assetPath": "images/img_173.jpg",
+      "title": "Seborrheic keratosis",
+      "detail": "Waxy stuck-on sharply demarcated plaque",
+      "caption": "Seborrheic keratosis – Waxy stuck-on sharply demarcated plaque",
+      "topicId": "t10",
+      "sectionId": "t10-sec-1",
+      "sectionTitle": "1. Benign skin tumors"
+    },
+    {
+      "id": "photo_174",
+      "assetPath": "images/img_174.jpg",
+      "title": "Melanocytic nevus (mole)",
+      "detail": "Symmetric uniform well-defined lesion",
+      "caption": "Melanocytic nevus (mole) – Symmetric uniform well-defined lesion",
+      "topicId": "t10",
+      "sectionId": "t10-sec-1",
+      "sectionTitle": "1. Benign skin tumors"
+    },
+    {
+      "id": "photo_175",
+      "assetPath": "images/img_175.jpg",
+      "title": "Dermatofibroma",
+      "detail": "Firm brownish papule with dimple sign",
+      "caption": "Dermatofibroma – Firm brownish papule with dimple sign",
+      "topicId": "t10",
+      "sectionId": "t10-sec-1",
+      "sectionTitle": "1. Benign skin tumors"
+    },
+    {
+      "id": "photo_176",
+      "assetPath": "images/img_176.jpg",
+      "title": "Cherry angioma",
+      "detail": "Small bright-red to violaceous papules",
+      "caption": "Cherry angioma – Small bright-red to violaceous papules",
+      "topicId": "t10",
+      "sectionId": "t10-sec-1",
+      "sectionTitle": "1. Benign skin tumors"
+    },
+    {
+      "id": "photo_177",
+      "assetPath": "images/img_177.jpg",
+      "title": "Lipoma",
+      "detail": "Soft, mobile, painless subcutaneous lump",
+      "caption": "Lipoma – Soft, mobile, painless subcutaneous lump",
+      "topicId": "t10",
+      "sectionId": "t10-sec-1",
+      "sectionTitle": "1. Benign skin tumors"
+    },
+    {
+      "id": "photo_178",
+      "assetPath": "images/img_178.jpg",
+      "title": "Actinic keratosis (solar keratosis)",
+      "detail": "Rough gritty scaly papules on sun-exposed skin",
+      "caption": "Actinic keratosis (solar keratosis) – Rough gritty scaly papules on sun-exposed skin",
+      "topicId": "t10",
+      "sectionId": "t10-sec-2",
+      "sectionTitle": "2. Premalignant lesions"
+    },
+    {
+      "id": "photo_179",
+      "assetPath": "images/img_179.jpg",
+      "title": "Bowen disease",
+      "detail": "Squamous cell carcinoma in situ",
+      "caption": "Bowen disease – Squamous cell carcinoma in situ",
+      "topicId": "t10",
+      "sectionId": "t10-sec-2",
+      "sectionTitle": "2. Premalignant lesions"
+    },
+    {
+      "id": "photo_180",
+      "assetPath": "images/img_180.jpg",
+      "title": "Keratoacanthoma",
+      "detail": "Rapidly growing dome-shaped nodule with central keratin plug",
+      "caption": "Keratoacanthoma – Rapidly growing dome-shaped nodule with central keratin plug",
+      "topicId": "t10",
+      "sectionId": "t10-sec-2",
+      "sectionTitle": "2. Premalignant lesions"
+    },
+    {
+      "id": "photo_181",
+      "assetPath": "images/img_181.jpg",
+      "title": "Basal cell carcinoma (BCC)",
+      "detail": "Pearly papule with rolled edge and telangiectasia",
+      "caption": "Basal cell carcinoma (BCC) – Pearly papule with rolled edge and telangiectasia",
+      "topicId": "t10",
+      "sectionId": "t10-sec-3",
+      "sectionTitle": "3. Malignant skin tumors"
+    },
+    {
+      "id": "photo_182",
+      "assetPath": "images/img_182.jpg",
+      "title": "Squamous cell carcinoma (SCC)",
+      "detail": "Firm indurated scaly/crusted erythematous nodule",
+      "caption": "Squamous cell carcinoma (SCC) – Firm indurated scaly/crusted erythematous nodule",
+      "topicId": "t10",
+      "sectionId": "t10-sec-3",
+      "sectionTitle": "3. Malignant skin tumors"
+    },
+    {
+      "id": "photo_183",
+      "assetPath": "images/img_183.jpg",
+      "title": "Malignant melanoma",
+      "detail": "Irregular pigmented lesion",
+      "caption": "Malignant melanoma – Irregular pigmented lesion",
+      "topicId": "t10",
+      "sectionId": "t10-sec-3",
+      "sectionTitle": "3. Malignant skin tumors"
+    },
+    {
+      "id": "photo_184",
+      "assetPath": "images/img_184.jpg",
+      "title": "Superficial spreading melanoma",
+      "detail": "Irregular pigmented lesion with radial growth",
+      "caption": "Superficial spreading melanoma – Irregular pigmented lesion with radial growth",
+      "topicId": "t10",
+      "sectionId": "t10-sec-3",
+      "sectionTitle": "3. Malignant skin tumors"
+    },
+    {
+      "id": "photo_185",
+      "assetPath": "images/img_185.jpg",
+      "title": "Nodular melanoma",
+      "detail": "Raised blue-black or amelanotic nodule with rapid vertical growth",
+      "caption": "Nodular melanoma – Raised blue-black or amelanotic nodule with rapid vertical growth",
+      "topicId": "t10",
+      "sectionId": "t10-sec-3",
+      "sectionTitle": "3. Malignant skin tumors"
+    },
+    {
+      "id": "photo_186",
+      "assetPath": "images/img_186.jpg",
+      "title": "Melanoma clinical subtypes overview",
+      "detail": "3. Malignant skin tumors",
+      "caption": "Melanoma clinical subtypes overview",
+      "topicId": "t10",
+      "sectionId": "t10-sec-3",
+      "sectionTitle": "3. Malignant skin tumors"
+    },
+    {
+      "id": "photo_187",
+      "assetPath": "images/img_187.jpg",
+      "title": "Nonmelanoma Skin Cancer",
+      "detail": "BCC and SCC comparison",
+      "caption": "Nonmelanoma Skin Cancer – BCC and SCC comparison",
+      "topicId": "t10",
+      "sectionId": "t10-sec-4",
+      "sectionTitle": "4. The three major skin cancers — comparison"
+    },
+    {
+      "id": "photo_188",
+      "assetPath": "images/img_188.jpg",
+      "title": "Squamous cell carcinoma",
+      "detail": "Clinical presentation",
+      "caption": "Squamous cell carcinoma – Clinical presentation",
+      "topicId": "t10",
+      "sectionId": "t10-sec-4",
+      "sectionTitle": "4. The three major skin cancers — comparison"
+    },
+    {
+      "id": "photo_189",
+      "assetPath": "images/img_189.jpg",
+      "title": "Dysplastic nevi and melanoma risk",
+      "detail": "4. The three major skin cancers — comparison",
+      "caption": "Dysplastic nevi and melanoma risk",
+      "topicId": "t10",
+      "sectionId": "t10-sec-4",
+      "sectionTitle": "4. The three major skin cancers — comparison"
+    }
+  ]
+}

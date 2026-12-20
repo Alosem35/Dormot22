@@ -1,0 +1,751 @@
+{
+  "topics": [
+    {
+      "id": "t1",
+      "shortTitle": "Topic 1: Lesion Morphology",
+      "fullTitle": "Topic 1: Skin Lesion Terminology & Morphology",
+      "quizSectionId": "t1-quiz",
+      "mcqCount": 10,
+      "sections": [
+        {
+          "id": "t1-intro",
+          "title": "Overview & Golden Rule",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-1",
+          "title": "1. Basic Approach & Sequence",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-2",
+          "title": "2. Primary Skin Lesions",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-3",
+          "title": "3. Secondary Skin Lesions",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-4",
+          "title": "4. Shape & Configuration",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-5",
+          "title": "5. Distribution of Lesions",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-6",
+          "title": "6. Color & Vascular Terms",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-7",
+          "title": "7. Descriptive Terms & Nikolsky",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-8",
+          "title": "8. Describing an Ulcer",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-9",
+          "title": "9. Practical Exam Checklist",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-10",
+          "title": "10. Clinical Examples",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-sec-11",
+          "title": "11. High-Yield Summary Table",
+          "topicId": "t1",
+          "isQuiz": false
+        },
+        {
+          "id": "t1-quiz",
+          "title": "12. Test Yourself (10 MCQs)",
+          "topicId": "t1",
+          "isQuiz": true
+        },
+        {
+          "id": "t1-mastery",
+          "title": "Mastery Checklist & Next Steps",
+          "topicId": "t1",
+          "isQuiz": false
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "shortTitle": "Topic 2: Papulosquamous",
+      "fullTitle": "Topic 2: Psoriasis & Papulosquamous Disorders",
+      "quizSectionId": "t2-quiz",
+      "mcqCount": 8,
+      "sections": [
+        {
+          "id": "t2-intro",
+          "title": "Overview",
+          "topicId": "t2",
+          "isQuiz": false
+        },
+        {
+          "id": "t2-sec-1",
+          "title": "1. Psoriasis",
+          "topicId": "t2",
+          "isQuiz": false
+        },
+        {
+          "id": "t2-sec-2",
+          "title": "2. Lichen planus",
+          "topicId": "t2",
+          "isQuiz": false
+        },
+        {
+          "id": "t2-sec-3",
+          "title": "3. Pityriasis rosea",
+          "topicId": "t2",
+          "isQuiz": false
+        },
+        {
+          "id": "t2-sec-4",
+          "title": "4. Seborrheic dermatitis",
+          "topicId": "t2",
+          "isQuiz": false
+        },
+        {
+          "id": "t2-sec-5",
+          "title": "5. Pityriasis rubra pilaris",
+          "topicId": "t2",
+          "isQuiz": false
+        },
+        {
+          "id": "t2-sec-6",
+          "title": "6. Essential Comparison Table",
+          "topicId": "t2",
+          "isQuiz": false
+        },
+        {
+          "id": "t2-sec-7",
+          "title": "7. Rapid Exam Recognition",
+          "topicId": "t2",
+          "isQuiz": false
+        },
+        {
+          "id": "t2-quiz",
+          "title": "8. Test Yourself (8 MCQs)",
+          "topicId": "t2",
+          "isQuiz": true
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "shortTitle": "Topic 3: Eczema & Dermatitis",
+      "fullTitle": "Topic 3: Eczema and Dermatitis",
+      "quizSectionId": "t3-quiz",
+      "mcqCount": 5,
+      "sections": [
+        {
+          "id": "t3-intro",
+          "title": "Overview",
+          "topicId": "t3",
+          "isQuiz": false
+        },
+        {
+          "id": "t3-sec-1",
+          "title": "1. Basic concept",
+          "topicId": "t3",
+          "isQuiz": false
+        },
+        {
+          "id": "t3-sec-2",
+          "title": "2. Atopic dermatitis (AD)",
+          "topicId": "t3",
+          "isQuiz": false
+        },
+        {
+          "id": "t3-sec-3",
+          "title": "3. Contact dermatitis",
+          "topicId": "t3",
+          "isQuiz": false
+        },
+        {
+          "id": "t3-sec-4",
+          "title": "4. Other eczematous disorders",
+          "topicId": "t3",
+          "isQuiz": false
+        },
+        {
+          "id": "t3-sec-5",
+          "title": "5. High-yield comparison",
+          "topicId": "t3",
+          "isQuiz": false
+        },
+        {
+          "id": "t3-sec-6",
+          "title": "6. Differentials & exam traps",
+          "topicId": "t3",
+          "isQuiz": false
+        },
+        {
+          "id": "t3-quiz",
+          "title": "7. Quick exam questions (5 MCQs)",
+          "topicId": "t3",
+          "isQuiz": true
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "shortTitle": "Topic 4: Acne & Related",
+      "fullTitle": "Topic 4: Acne and Related Disorders",
+      "quizSectionId": "t4-quiz",
+      "mcqCount": 6,
+      "sections": [
+        {
+          "id": "t4-intro",
+          "title": "Overview",
+          "topicId": "t4",
+          "isQuiz": false
+        },
+        {
+          "id": "t4-sec-1",
+          "title": "1. Acne vulgaris",
+          "topicId": "t4",
+          "isQuiz": false
+        },
+        {
+          "id": "t4-sec-2",
+          "title": "2. Treatment of acne vulgaris",
+          "topicId": "t4",
+          "isQuiz": false
+        },
+        {
+          "id": "t4-sec-3",
+          "title": "3. Related acne disorders",
+          "topicId": "t4",
+          "isQuiz": false
+        },
+        {
+          "id": "t4-sec-4",
+          "title": "4. Essential differential diagnosis",
+          "topicId": "t4",
+          "isQuiz": false
+        },
+        {
+          "id": "t4-sec-5",
+          "title": "5. Golden exam points",
+          "topicId": "t4",
+          "isQuiz": false
+        },
+        {
+          "id": "t4-quiz",
+          "title": "6. Test yourself (6 MCQs)",
+          "topicId": "t4",
+          "isQuiz": true
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "shortTitle": "Topic 5: Urticaria & Drug Eruptions",
+      "fullTitle": "Topic 5: Urticaria & Drug Eruptions",
+      "quizSectionId": "t5-quiz",
+      "mcqCount": 7,
+      "sections": [
+        {
+          "id": "t5-intro",
+          "title": "Overview",
+          "topicId": "t5",
+          "isQuiz": false
+        },
+        {
+          "id": "t5-sec-1",
+          "title": "1. Urticaria",
+          "topicId": "t5",
+          "isQuiz": false
+        },
+        {
+          "id": "t5-sec-2",
+          "title": "2. Angioedema",
+          "topicId": "t5",
+          "isQuiz": false
+        },
+        {
+          "id": "t5-sec-3",
+          "title": "3. Diagnosis & treatment of urticaria",
+          "topicId": "t5",
+          "isQuiz": false
+        },
+        {
+          "id": "t5-sec-4",
+          "title": "4. Drug eruptions",
+          "topicId": "t5",
+          "isQuiz": false
+        },
+        {
+          "id": "t5-sec-5",
+          "title": "5. Common types of drug eruptions",
+          "topicId": "t5",
+          "isQuiz": false
+        },
+        {
+          "id": "t5-sec-6",
+          "title": "6. Severe cutaneous adverse drug reactions (SCARs)",
+          "topicId": "t5",
+          "isQuiz": false
+        },
+        {
+          "id": "t5-sec-7",
+          "title": "7. Compare major severe drug reactions",
+          "topicId": "t5",
+          "isQuiz": false
+        },
+        {
+          "id": "t5-sec-8",
+          "title": "8. Final exam pearls",
+          "topicId": "t5",
+          "isQuiz": false
+        },
+        {
+          "id": "t5-quiz",
+          "title": "9. Test yourself — 7 MCQs",
+          "topicId": "t5",
+          "isQuiz": true
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "shortTitle": "Topic 6: Blistering Disorders",
+      "fullTitle": "Topic 6: Blistering Disorders",
+      "quizSectionId": "t6-quiz",
+      "mcqCount": 7,
+      "sections": [
+        {
+          "id": "t6-intro",
+          "title": "Overview",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-sec-1",
+          "title": "1. Basic concepts",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-sec-2",
+          "title": "2. Pemphigus vulgaris (PV)",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-sec-3",
+          "title": "3. Bullous pemphigoid (BP)",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-sec-4",
+          "title": "4. Pemphigus vulgaris vs bullous pemphigoid",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-sec-5",
+          "title": "5. Dermatitis herpetiformis (DH)",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-sec-6",
+          "title": "6. Linear IgA bullous dermatosis",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-sec-7",
+          "title": "7. Epidermolysis bullosa (EB)",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-sec-8",
+          "title": "8. High-yield comparison",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-sec-9",
+          "title": "9. Don't confuse these signs",
+          "topicId": "t6",
+          "isQuiz": false
+        },
+        {
+          "id": "t6-quiz",
+          "title": "10. Exam practice — 7 MCQs",
+          "topicId": "t6",
+          "isQuiz": true
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "shortTitle": "Topic 7: Pigmentation Disorders",
+      "fullTitle": "Topic 7: Pigmentation Disorders",
+      "quizSectionId": "t7-quiz",
+      "mcqCount": 7,
+      "sections": [
+        {
+          "id": "t7-intro",
+          "title": "Overview",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-sec-1",
+          "title": "1. Basic classification",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-sec-2",
+          "title": "2. Vitiligo",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-sec-3",
+          "title": "3. Melasma",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-sec-4",
+          "title": "4. Post-inflammatory hyperpigmentation (PIH)",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-sec-5",
+          "title": "5. Pityriasis versicolor (Tinea versicolor)",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-sec-6",
+          "title": "6. Albinism",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-sec-7",
+          "title": "7. Other important disorders",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-sec-8",
+          "title": "8. High-yield comparison",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-sec-9",
+          "title": "9. Golden exam points",
+          "topicId": "t7",
+          "isQuiz": false
+        },
+        {
+          "id": "t7-quiz",
+          "title": "10. Test yourself — 7 MCQs",
+          "topicId": "t7",
+          "isQuiz": true
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "shortTitle": "Topic 8: Hair & Nail Disorders",
+      "fullTitle": "Topic 8: Hair and Nail Disorders",
+      "quizSectionId": "t8-quiz",
+      "mcqCount": 8,
+      "sections": [
+        {
+          "id": "t8-intro",
+          "title": "Overview",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-1",
+          "title": "1. Basic classification of alopecia",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-2",
+          "title": "2. Alopecia areata",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-3",
+          "title": "3. Androgenetic alopecia",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-4",
+          "title": "4. Telogen effluvium",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-5",
+          "title": "5. Anagen effluvium",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-6",
+          "title": "6. Tinea capitis",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-7",
+          "title": "7. Other important hair disorders",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-8",
+          "title": "8. Basic nail anatomy",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-9",
+          "title": "9. Common nail abnormalities",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-10",
+          "title": "10. Nail changes & systemic disease",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-11",
+          "title": "11. High-yield comparison: hair loss",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-sec-12",
+          "title": "12. Golden exam points",
+          "topicId": "t8",
+          "isQuiz": false
+        },
+        {
+          "id": "t8-quiz",
+          "title": "13. MCQ practice — Eight MCQs",
+          "topicId": "t8",
+          "isQuiz": true
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "shortTitle": "Topic 9: Skin Infections (Part 1)",
+      "fullTitle": "Topic 9: Skin Infections (Part 1)",
+      "quizSectionId": "t9-quiz",
+      "mcqCount": 6,
+      "sections": [
+        {
+          "id": "t9-intro",
+          "title": "Overview",
+          "topicId": "t9",
+          "isQuiz": false
+        },
+        {
+          "id": "t9-sec-1",
+          "title": "1. Bacterial infections",
+          "topicId": "t9",
+          "isQuiz": false
+        },
+        {
+          "id": "t9-sec-2",
+          "title": "2. Fungal infections — Dermatophytosis (Tinea)",
+          "topicId": "t9",
+          "isQuiz": false
+        },
+        {
+          "id": "t9-sec-3",
+          "title": "3. Yeast infections",
+          "topicId": "t9",
+          "isQuiz": false
+        },
+        {
+          "id": "t9-sec-4",
+          "title": "4. Viral skin infections",
+          "topicId": "t9",
+          "isQuiz": false
+        },
+        {
+          "id": "t9-sec-5",
+          "title": "5. Parasitic infestations",
+          "topicId": "t9",
+          "isQuiz": false
+        },
+        {
+          "id": "t9-sec-6",
+          "title": "6. High-yield diagnostic comparison",
+          "topicId": "t9",
+          "isQuiz": false
+        },
+        {
+          "id": "t9-quiz",
+          "title": "7. Test yourself — MCQs",
+          "topicId": "t9",
+          "isQuiz": true
+        }
+      ]
+    },
+    {
+      "id": "t9b",
+      "shortTitle": "Topic 9B: Skin Infections (Part 2)",
+      "fullTitle": "Topic 9B: Skin Infections (Part 2)",
+      "quizSectionId": "t9b-quiz",
+      "mcqCount": 10,
+      "sections": [
+        {
+          "id": "t9b-intro",
+          "title": "Overview",
+          "topicId": "t9b",
+          "isQuiz": false
+        },
+        {
+          "id": "t9b-sec-1",
+          "title": "1. Additional bacterial skin infections",
+          "topicId": "t9b",
+          "isQuiz": false
+        },
+        {
+          "id": "t9b-sec-2",
+          "title": "2. Additional fungal infections",
+          "topicId": "t9b",
+          "isQuiz": false
+        },
+        {
+          "id": "t9b-sec-3",
+          "title": "3. Other important skin infections",
+          "topicId": "t9b",
+          "isQuiz": false
+        },
+        {
+          "id": "t9b-sec-4a",
+          "title": "4A. Leprosy (Hansen disease)",
+          "topicId": "t9b",
+          "isQuiz": false
+        },
+        {
+          "id": "t9b-sec-4b",
+          "title": "4B. Cutaneous tuberculosis",
+          "topicId": "t9b",
+          "isQuiz": false
+        },
+        {
+          "id": "t9b-sec-4c",
+          "title": "4C. Atypical mycobacterial infections",
+          "topicId": "t9b",
+          "isQuiz": false
+        },
+        {
+          "id": "t9b-sec-5",
+          "title": "5. Final high-yield comparison",
+          "topicId": "t9b",
+          "isQuiz": false
+        },
+        {
+          "id": "t9b-quiz",
+          "title": "6. Test yourself — clinical MCQs (10 MCQs)",
+          "topicId": "t9b",
+          "isQuiz": true
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "shortTitle": "Topic 10: Skin Tumors",
+      "fullTitle": "Topic 10: Skin Tumors",
+      "quizSectionId": "t10-quiz",
+      "mcqCount": 6,
+      "sections": [
+        {
+          "id": "t10-intro",
+          "title": "Overview",
+          "topicId": "t10",
+          "isQuiz": false
+        },
+        {
+          "id": "t10-sec-1",
+          "title": "1. Benign skin tumors",
+          "topicId": "t10",
+          "isQuiz": false
+        },
+        {
+          "id": "t10-sec-2",
+          "title": "2. Premalignant lesions",
+          "topicId": "t10",
+          "isQuiz": false
+        },
+        {
+          "id": "t10-sec-3",
+          "title": "3. Malignant skin tumors",
+          "topicId": "t10",
+          "isQuiz": false
+        },
+        {
+          "id": "t10-sec-4",
+          "title": "4. The three major skin cancers — comparison",
+          "topicId": "t10",
+          "isQuiz": false
+        },
+        {
+          "id": "t10-sec-5",
+          "title": "5. Important special concepts",
+          "topicId": "t10",
+          "isQuiz": false
+        },
+        {
+          "id": "t10-quiz",
+          "title": "6. MCQs — test your recognition",
+          "topicId": "t10",
+          "isQuiz": true
+        }
+      ]
+    }
+  ]
+}

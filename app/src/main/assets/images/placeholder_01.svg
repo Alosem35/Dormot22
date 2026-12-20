@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="280" rx="12" fill="url(#g)"/>
+  <circle cx="240" cy="112" r="34" fill="#ccfbf1" stroke="#0d9488" stroke-width="3"/>
+  <path d="M240 96v32M224 112h32" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+  <text x="240" y="176" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#0f172a">Perioral dermatitis – Small papules sparing th</text>
+  <text x="240" y="202" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Offline Clinical Reference Figure</text>
+</svg>

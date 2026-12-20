@@ -1,0 +1,1044 @@
+{
+  "questions": [
+    {
+      "id": "mcq_t1_001",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "A flat brown lesion measuring 5 mm. What is its morphology?",
+      "options": [
+        "Patch",
+        "Macule",
+        "Papule",
+        "Plaque"
+      ],
+      "correctAnswer": "Macule"
+    },
+    {
+      "id": "mcq_t1_002",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "A patient has a 2 cm elevated, flat-topped lesion. What is it?",
+      "options": [
+        "Macule",
+        "Papule",
+        "Plaque",
+        "Vesicle"
+      ],
+      "correctAnswer": "Plaque"
+    },
+    {
+      "id": "mcq_t1_003",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "A fluid-filled lesion measuring 2 cm is called:",
+      "options": [
+        "Vesicle",
+        "Pustule",
+        "Bulla",
+        "Wheal"
+      ],
+      "correctAnswer": "Bulla"
+    },
+    {
+      "id": "mcq_t1_004",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "Which lesion is characteristically associated with urticaria?",
+      "options": [
+        "Nodule",
+        "Wheal",
+        "Scale",
+        "Ulcer"
+      ],
+      "correctAnswer": "Wheal"
+    },
+    {
+      "id": "mcq_t1_005",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "A patient has a chronic thickened plaque with exaggerated skin markings. This is:",
+      "options": [
+        "Erosion",
+        "Lichenification",
+        "Crust",
+        "Atrophy"
+      ],
+      "correctAnswer": "Lichenification"
+    },
+    {
+      "id": "mcq_t1_006",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "Which lesion is characterized by loss of epidermis and dermis?",
+      "options": [
+        "Erosion",
+        "Excoriation",
+        "Ulcer",
+        "Scale"
+      ],
+      "correctAnswer": "Ulcer"
+    },
+    {
+      "id": "mcq_t1_007",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "An annular lesion with an active scaly border and central clearing suggests:",
+      "options": [
+        "Psoriasis",
+        "Tinea corporis",
+        "Vitiligo",
+        "Urticaria"
+      ],
+      "correctAnswer": "Tinea corporis"
+    },
+    {
+      "id": "mcq_t1_008",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "A non-blanching pinpoint red lesion is called:",
+      "options": [
+        "Erythema",
+        "Wheal",
+        "Petechia",
+        "Macule"
+      ],
+      "correctAnswer": "Petechia"
+    },
+    {
+      "id": "mcq_t1_009",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "An ulcer with an everted edge raises suspicion of:",
+      "options": [
+        "Venous ulcer",
+        "Tuberculosis",
+        "Squamous cell carcinoma",
+        "Healing ulcer"
+      ],
+      "correctAnswer": "Squamous cell carcinoma"
+    },
+    {
+      "id": "mcq_t1_010",
+      "topicId": "t1",
+      "sectionId": "t1-quiz",
+      "question": "Which distribution is characteristic of herpes zoster?",
+      "options": [
+        "Symmetrical flexural",
+        "Dermatomal and unilateral",
+        "Generalized symmetrical",
+        "Seborrheic"
+      ],
+      "correctAnswer": "Dermatomal and unilateral"
+    },
+    {
+      "id": "mcq_t2_011",
+      "topicId": "t2",
+      "sectionId": "t2-quiz",
+      "question": "A young patient develops numerous drop-like scaly lesions after streptococcal pharyngitis. Diagnosis?",
+      "options": [
+        "Plaque psoriasis",
+        "Guttate psoriasis",
+        "Pityriasis rosea",
+        "Lichen planus"
+      ],
+      "correctAnswer": "Guttate psoriasis"
+    },
+    {
+      "id": "mcq_t2_012",
+      "topicId": "t2",
+      "sectionId": "t2-quiz",
+      "question": "Which sign is characteristic of psoriasis?",
+      "options": [
+        "Wickham striae",
+        "Auspitz sign",
+        "Nikolsky sign",
+        "Darier sign"
+      ],
+      "correctAnswer": "Auspitz sign"
+    },
+    {
+      "id": "mcq_t2_013",
+      "topicId": "t2",
+      "sectionId": "t2-quiz",
+      "question": "Pruritic, violaceous, polygonal, flat-topped papules suggest:",
+      "options": [
+        "Seborrheic dermatitis",
+        "Lichen planus",
+        "PRP",
+        "Pityriasis rosea"
+      ],
+      "correctAnswer": "Lichen planus"
+    },
+    {
+      "id": "mcq_t2_014",
+      "topicId": "t2",
+      "sectionId": "t2-quiz",
+      "question": "A single herald patch followed by a Christmas-tree eruption suggests:",
+      "options": [
+        "Psoriasis",
+        "Pityriasis rosea",
+        "Lichen planus",
+        "Tinea corporis"
+      ],
+      "correctAnswer": "Pityriasis rosea"
+    },
+    {
+      "id": "mcq_t2_015",
+      "topicId": "t2",
+      "sectionId": "t2-quiz",
+      "question": "Greasy yellow scales involving the eyebrows and nasolabial folds suggest:",
+      "options": [
+        "Psoriasis",
+        "Seborrheic dermatitis",
+        "Lichen planus",
+        "Vitiligo"
+      ],
+      "correctAnswer": "Seborrheic dermatitis"
+    },
+    {
+      "id": "mcq_t2_016",
+      "topicId": "t2",
+      "sectionId": "t2-quiz",
+      "question": "Which finding is typical of pityriasis rubra pilaris?",
+      "options": [
+        "Wickham striae",
+        "Islands of sparing",
+        "Cherry-red spot",
+        "Auspitz sign"
+      ],
+      "correctAnswer": "Islands of sparing"
+    },
+    {
+      "id": "mcq_t2_017",
+      "topicId": "t2",
+      "sectionId": "t2-quiz",
+      "question": "Which is a characteristic nail finding in psoriasis?",
+      "options": [
+        "Pterygium",
+        "Nail pitting",
+        "Beau lines only",
+        "Clubbing"
+      ],
+      "correctAnswer": "Nail pitting"
+    },
+    {
+      "id": "mcq_t2_018",
+      "topicId": "t2",
+      "sectionId": "t2-quiz",
+      "question": "Which condition is associated with a risk of scarring alopecia?",
+      "options": [
+        "Lichen planopilaris",
+        "Pityriasis rosea",
+        "Guttate psoriasis",
+        "Seborrheic dermatitis"
+      ],
+      "correctAnswer": "Lichen planopilaris"
+    },
+    {
+      "id": "mcq_t3_019",
+      "topicId": "t3",
+      "sectionId": "t3-quiz",
+      "question": "A 7-year-old child has intense itching and chronic eczema mainly in the antecubital and popliteal fossae. Most likely diagnosis?",
+      "options": [
+        "A. Psoriasis",
+        "B. Atopic dermatitis",
+        "C. Contact dermatitis",
+        "D. Nummular eczema"
+      ],
+      "correctAnswer": "B. Atopic dermatitis"
+    },
+    {
+      "id": "mcq_t3_020",
+      "topicId": "t3",
+      "sectionId": "t3-quiz",
+      "question": "A patient develops an itchy rash 48 hours after wearing nickel jewelry. Mechanism?",
+      "options": [
+        "A. Type I hypersensitivity",
+        "B. Type II hypersensitivity",
+        "C. Type III hypersensitivity",
+        "D. Type IV hypersensitivity"
+      ],
+      "correctAnswer": "D. Type IV hypersensitivity"
+    },
+    {
+      "id": "mcq_t3_021",
+      "topicId": "t3",
+      "sectionId": "t3-quiz",
+      "question": "Which test helps identify the allergen in allergic contact dermatitis?",
+      "options": [
+        "A. Skin prick test",
+        "B. Patch test",
+        "C. KOH examination",
+        "D. Serum IgE"
+      ],
+      "correctAnswer": "B. Patch test"
+    },
+    {
+      "id": "mcq_t3_022",
+      "topicId": "t3",
+      "sectionId": "t3-quiz",
+      "question": "A patient has coin-shaped itchy plaques on the legs. Diagnosis?",
+      "options": [
+        "A. Nummular eczema",
+        "B. Lichen planus",
+        "C. Psoriasis",
+        "D. Vitiligo"
+      ],
+      "correctAnswer": "A. Nummular eczema"
+    },
+    {
+      "id": "mcq_t3_023",
+      "topicId": "t3",
+      "sectionId": "t3-quiz",
+      "question": "A thickened plaque with exaggerated skin markings due to chronic rubbing is called:",
+      "options": [
+        "A. Atrophy",
+        "B. Lichenification",
+        "C. Excoriation",
+        "D. Crust"
+      ],
+      "correctAnswer": "B. Lichenification"
+    },
+    {
+      "id": "mcq_t4_024",
+      "topicId": "t4",
+      "sectionId": "t4-quiz",
+      "question": "What is the hallmark lesion of acne vulgaris?",
+      "options": [
+        "A. Telangiectasia",
+        "B. Comedone",
+        "C. Wheal",
+        "D. Vesicle"
+      ],
+      "correctAnswer": "B. Comedone"
+    },
+    {
+      "id": "mcq_t4_025",
+      "topicId": "t4",
+      "sectionId": "t4-quiz",
+      "question": "Which drug is particularly useful for comedonal acne?",
+      "options": [
+        "A. Adapalene",
+        "B. Oral prednisolone",
+        "C. Topical antifungal",
+        "D. Oral acyclovir"
+      ],
+      "correctAnswer": "A. Adapalene"
+    },
+    {
+      "id": "mcq_t4_026",
+      "topicId": "t4",
+      "sectionId": "t4-quiz",
+      "question": "Which statement about topical clindamycin is correct?",
+      "options": [
+        "A. Use alone as first-line treatment",
+        "B. Combine with benzoyl peroxide",
+        "C. It is the treatment of choice for nodulocystic acne",
+        "D. It prevents all acne scarring"
+      ],
+      "correctAnswer": "B. Combine with benzoyl peroxide"
+    },
+    {
+      "id": "mcq_t4_027",
+      "topicId": "t4",
+      "sectionId": "t4-quiz",
+      "question": "A patient has centrofacial erythema, flushing and papules, but no comedones. Diagnosis?",
+      "options": [
+        "A. Acne vulgaris",
+        "B. Rosacea",
+        "C. HS",
+        "D. Perioral dermatitis"
+      ],
+      "correctAnswer": "B. Rosacea"
+    },
+    {
+      "id": "mcq_t4_028",
+      "topicId": "t4",
+      "sectionId": "t4-quiz",
+      "question": "Recurrent painful axillary nodules with sinus tracts and scarring suggest:",
+      "options": [
+        "A. Rosacea",
+        "B. Nummular eczema",
+        "C. Hidradenitis suppurativa",
+        "D. Acne vulgaris"
+      ],
+      "correctAnswer": "C. Hidradenitis suppurativa"
+    },
+    {
+      "id": "mcq_t4_029",
+      "topicId": "t4",
+      "sectionId": "t4-quiz",
+      "question": "The most important safety concern with oral isotretinoin is:",
+      "options": [
+        "A. Nephrotoxicity",
+        "B. Teratogenicity",
+        "C. Ototoxicity",
+        "D. Hypoglycemia"
+      ],
+      "correctAnswer": "B. Teratogenicity"
+    },
+    {
+      "id": "mcq_t5_030",
+      "topicId": "t5",
+      "sectionId": "t5-quiz",
+      "question": "An individual urticarial wheal usually disappears within:",
+      "options": [
+        "A. 2 hours",
+        "B. 24 hours",
+        "C. 72 hours",
+        "D. One week"
+      ],
+      "correctAnswer": "B. 24 hours"
+    },
+    {
+      "id": "mcq_t5_031",
+      "topicId": "t5",
+      "sectionId": "t5-quiz",
+      "question": "First-line treatment for chronic spontaneous urticaria is:",
+      "options": [
+        "A. Long-term prednisolone",
+        "B. Second-generation H1 antihistamine",
+        "C. Oral antibiotics",
+        "D. Topical antifungals"
+      ],
+      "correctAnswer": "B. Second-generation H1 antihistamine"
+    },
+    {
+      "id": "mcq_t5_032",
+      "topicId": "t5",
+      "sectionId": "t5-quiz",
+      "question": "A sharply demarcated dusky lesion recurring at the same site after taking a medication suggests:",
+      "options": [
+        "A. DRESS",
+        "B. AGEP",
+        "C. Fixed drug eruption",
+        "D. SJS"
+      ],
+      "correctAnswer": "C. Fixed drug eruption"
+    },
+    {
+      "id": "mcq_t5_033",
+      "topicId": "t5",
+      "sectionId": "t5-quiz",
+      "question": "A patient develops fever, facial edema, eosinophilia and hepatitis several weeks after starting allopurinol. Diagnosis?",
+      "options": [
+        "A. AGEP",
+        "B. DRESS",
+        "C. Urticaria",
+        "D. Fixed drug eruption"
+      ],
+      "correctAnswer": "B. DRESS"
+    },
+    {
+      "id": "mcq_t5_034",
+      "topicId": "t5",
+      "sectionId": "t5-quiz",
+      "question": "Which finding is most characteristic of SJS/TEN?",
+      "options": [
+        "A. Comedones",
+        "B. Epidermal detachment with mucosal involvement",
+        "C. Isolated facial flushing",
+        "D. Transient wheals"
+      ],
+      "correctAnswer": "B. Epidermal detachment with mucosal involvement"
+    },
+    {
+      "id": "mcq_t5_035",
+      "topicId": "t5",
+      "sectionId": "t5-quiz",
+      "question": "A patient develops numerous tiny sterile pustules, fever and neutrophilia shortly after antibiotics. Diagnosis?",
+      "options": [
+        "A. AGEP",
+        "B. DRESS",
+        "C. SJS",
+        "D. Rosacea"
+      ],
+      "correctAnswer": "A. AGEP"
+    },
+    {
+      "id": "mcq_t5_036",
+      "topicId": "t5",
+      "sectionId": "t5-quiz",
+      "question": "Which feature suggests urticarial vasculitis rather than ordinary urticaria?",
+      "options": [
+        "A. Intense itching alone",
+        "B. Wheals disappearing within 2 hours",
+        "C. Lesions persisting over 24 hours and leaving bruising",
+        "D. Transient dermographism"
+      ],
+      "correctAnswer": "C. Lesions persisting over 24 hours and leaving bruising"
+    },
+    {
+      "id": "mcq_t6_037",
+      "topicId": "t6",
+      "sectionId": "t6-quiz",
+      "question": "A 55-year-old patient presents with painful oral erosions and flaccid skin bullae. Nikolsky sign is positive. Most likely diagnosis?",
+      "options": [
+        "A. Bullous pemphigoid",
+        "B. Pemphigus vulgaris",
+        "C. Dermatitis herpetiformis",
+        "D. Epidermolysis bullosa"
+      ],
+      "correctAnswer": "B. Pemphigus vulgaris"
+    },
+    {
+      "id": "mcq_t6_038",
+      "topicId": "t6",
+      "sectionId": "t6-quiz",
+      "question": "The main autoantigen in pemphigus vulgaris is:",
+      "options": [
+        "A. BP180",
+        "B. Type VII collagen",
+        "C. Desmoglein 3",
+        "D. Epidermal transglutaminase"
+      ],
+      "correctAnswer": "C. Desmoglein 3"
+    },
+    {
+      "id": "mcq_t6_039",
+      "topicId": "t6",
+      "sectionId": "t6-quiz",
+      "question": "An elderly patient develops intensely itchy, tense bullae. Histology shows a subepidermal blister with eosinophils. Diagnosis?",
+      "options": [
+        "A. Pemphigus vulgaris",
+        "B. Bullous pemphigoid",
+        "C. Linear IgA disease",
+        "D. Dermatitis herpetiformis"
+      ],
+      "correctAnswer": "B. Bullous pemphigoid"
+    },
+    {
+      "id": "mcq_t6_040",
+      "topicId": "t6",
+      "sectionId": "t6-quiz",
+      "question": "The characteristic DIF pattern in bullous pemphigoid is:",
+      "options": [
+        "A. Intercellular fishnet IgG",
+        "B. Granular IgA in dermal papillae",
+        "C. Linear IgG and C3 at basement membrane",
+        "D. Linear IgA at basement membrane"
+      ],
+      "correctAnswer": "C. Linear IgG and C3 at basement membrane"
+    },
+    {
+      "id": "mcq_t6_041",
+      "topicId": "t6",
+      "sectionId": "t6-quiz",
+      "question": "A patient has intensely itchy grouped vesicles over the elbows and buttocks. Which antibody deposition is expected?",
+      "options": [
+        "A. Granular IgA",
+        "B. Intercellular IgG",
+        "C. Linear IgM",
+        "D. Granular C3 only"
+      ],
+      "correctAnswer": "A. Granular IgA"
+    },
+    {
+      "id": "mcq_t6_042",
+      "topicId": "t6",
+      "sectionId": "t6-quiz",
+      "question": "The first-line drug for rapid symptomatic control of dermatitis herpetiformis is:",
+      "options": [
+        "A. Methotrexate",
+        "B. Dapsone",
+        "C. Acyclovir",
+        "D. Isotretinoin"
+      ],
+      "correctAnswer": "B. Dapsone"
+    },
+    {
+      "id": "mcq_t6_043",
+      "topicId": "t6",
+      "sectionId": "t6-quiz",
+      "question": "A child develops annular groups of blisters described as a string of pearls. DIF shows linear IgA. Diagnosis?",
+      "options": [
+        "A. Bullous pemphigoid",
+        "B. Pemphigus vulgaris",
+        "C. Linear IgA bullous dermatosis",
+        "D. Epidermolysis bullosa simplex"
+      ],
+      "correctAnswer": "C. Linear IgA bullous dermatosis"
+    },
+    {
+      "id": "mcq_t7_044",
+      "topicId": "t7",
+      "sectionId": "t7-quiz",
+      "question": "A patient has sharply demarcated chalk-white patches on the hands. Wood's lamp shows bright blue-white accentuation. Diagnosis?",
+      "options": [
+        "A. Pityriasis alba",
+        "B. Vitiligo",
+        "C. Melasma",
+        "D. Pityriasis versicolor"
+      ],
+      "correctAnswer": "B. Vitiligo"
+    },
+    {
+      "id": "mcq_t7_045",
+      "topicId": "t7",
+      "sectionId": "t7-quiz",
+      "question": "A patient has multiple hypopigmented patches with fine scale over the upper trunk. KOH shows spaghetti and meatballs. Cause?",
+      "options": [
+        "A. Autoimmune melanocyte destruction",
+        "B. Malassezia species",
+        "C. Corynebacterium",
+        "D. Dermatophyte infection"
+      ],
+      "correctAnswer": "B. Malassezia species"
+    },
+    {
+      "id": "mcq_t7_046",
+      "topicId": "t7",
+      "sectionId": "t7-quiz",
+      "question": "Symmetrical brown patches over the cheeks and forehead in a pregnant woman suggest:",
+      "options": [
+        "A. Vitiligo",
+        "B. Melasma",
+        "C. Albinism",
+        "D. Pityriasis alba"
+      ],
+      "correctAnswer": "B. Melasma"
+    },
+    {
+      "id": "mcq_t7_047",
+      "topicId": "t7",
+      "sectionId": "t7-quiz",
+      "question": "Dark macules remaining after acne lesions heal are called:",
+      "options": [
+        "A. Leukoderma",
+        "B. Post-inflammatory hyperpigmentation",
+        "C. Melasma",
+        "D. Nevus depigmentosus"
+      ],
+      "correctAnswer": "B. Post-inflammatory hyperpigmentation"
+    },
+    {
+      "id": "mcq_t7_048",
+      "topicId": "t7",
+      "sectionId": "t7-quiz",
+      "question": "Ill-defined, slightly scaly hypopigmented patches on a child's cheeks suggest:",
+      "options": [
+        "A. Vitiligo",
+        "B. Pityriasis alba",
+        "C. Albinism",
+        "D. Melasma"
+      ],
+      "correctAnswer": "B. Pityriasis alba"
+    },
+    {
+      "id": "mcq_t7_049",
+      "topicId": "t7",
+      "sectionId": "t7-quiz",
+      "question": "Which condition is associated with nystagmus, photophobia and reduced visual acuity?",
+      "options": [
+        "A. Melasma",
+        "B. PIH",
+        "C. Oculocutaneous albinism",
+        "D. Pityriasis versicolor"
+      ],
+      "correctAnswer": "C. Oculocutaneous albinism"
+    },
+    {
+      "id": "mcq_t7_050",
+      "topicId": "t7",
+      "sectionId": "t7-quiz",
+      "question": "Six or more café-au-lait macules in a child should raise suspicion for:",
+      "options": [
+        "A. Vitiligo",
+        "B. Neurofibromatosis type 1",
+        "C. Melasma",
+        "D. Pityriasis alba"
+      ],
+      "correctAnswer": "B. Neurofibromatosis type 1"
+    },
+    {
+      "id": "mcq_t8_051",
+      "topicId": "t8",
+      "sectionId": "t8-quiz",
+      "question": "A patient presents with smooth, round bald patches and exclamation-mark hairs. Diagnosis?",
+      "options": [
+        "A. Tinea capitis",
+        "B. Alopecia areata",
+        "C. Telogen effluvium",
+        "D. Androgenetic alopecia"
+      ],
+      "correctAnswer": "B. Alopecia areata"
+    },
+    {
+      "id": "mcq_t8_052",
+      "topicId": "t8",
+      "sectionId": "t8-quiz",
+      "question": "Diffuse hair shedding begins 3 months after a severe febrile illness. Diagnosis?",
+      "options": [
+        "A. Anagen effluvium",
+        "B. Telogen effluvium",
+        "C. Alopecia areata",
+        "D. Traction alopecia"
+      ],
+      "correctAnswer": "B. Telogen effluvium"
+    },
+    {
+      "id": "mcq_t8_053",
+      "topicId": "t8",
+      "sectionId": "t8-quiz",
+      "question": "A child has scaly patches, broken hairs and cervical lymphadenopathy. Best treatment?",
+      "options": [
+        "A. Topical corticosteroids alone",
+        "B. Oral antifungal therapy",
+        "C. Topical minoxidil",
+        "D. Oral isotretinoin"
+      ],
+      "correctAnswer": "B. Oral antifungal therapy"
+    },
+    {
+      "id": "mcq_t8_054",
+      "topicId": "t8",
+      "sectionId": "t8-quiz",
+      "question": "Which nail finding is classically associated with iron deficiency anemia?",
+      "options": [
+        "A. Clubbing",
+        "B. Koilonychia",
+        "C. Nail pitting",
+        "D. Onycholysis"
+      ],
+      "correctAnswer": "B. Koilonychia"
+    },
+    {
+      "id": "mcq_t8_055",
+      "topicId": "t8",
+      "sectionId": "t8-quiz",
+      "question": "Multiple small depressions in the nail plate are called:",
+      "options": [
+        "A. Beau's lines",
+        "B. Leukonychia",
+        "C. Nail pitting",
+        "D. Onycholysis"
+      ],
+      "correctAnswer": "C. Nail pitting"
+    },
+    {
+      "id": "mcq_t8_056",
+      "topicId": "t8",
+      "sectionId": "t8-quiz",
+      "question": "Transverse nail depressions following a severe systemic illness are:",
+      "options": [
+        "A. Muehrcke's lines",
+        "B. Beau's lines",
+        "C. Splinter hemorrhages",
+        "D. Terry's nails"
+      ],
+      "correctAnswer": "B. Beau's lines"
+    },
+    {
+      "id": "mcq_t8_057",
+      "topicId": "t8",
+      "sectionId": "t8-quiz",
+      "question": "Green discoloration of an onycholytic nail suggests infection with:",
+      "options": [
+        "A. Candida albicans",
+        "B. Staphylococcus aureus",
+        "C. Pseudomonas aeruginosa",
+        "D. Trichophyton rubrum"
+      ],
+      "correctAnswer": "C. Pseudomonas aeruginosa"
+    },
+    {
+      "id": "mcq_t8_058",
+      "topicId": "t8",
+      "sectionId": "t8-quiz",
+      "question": "Loss of follicular openings in a patient with progressive hair loss suggests:",
+      "options": [
+        "A. Telogen effluvium",
+        "B. Alopecia areata",
+        "C. Scarring alopecia",
+        "D. Androgenetic alopecia"
+      ],
+      "correctAnswer": "C. Scarring alopecia"
+    },
+    {
+      "id": "mcq_t9_059",
+      "topicId": "t9",
+      "sectionId": "t9-quiz",
+      "question": "A child presents with superficial erosions covered by honey-colored crusts. Most likely diagnosis?",
+      "options": [
+        "A. Cellulitis",
+        "B. Impetigo",
+        "C. Erysipelas",
+        "D. Folliculitis"
+      ],
+      "correctAnswer": "B. Impetigo"
+    },
+    {
+      "id": "mcq_t9_060",
+      "topicId": "t9",
+      "sectionId": "t9-quiz",
+      "question": "A patient has a unilateral painful vesicular rash following a thoracic dermatome. Diagnosis?",
+      "options": [
+        "A. Herpes simplex",
+        "B. Varicella",
+        "C. Herpes zoster",
+        "D. Molluscum contagiosum"
+      ],
+      "correctAnswer": "C. Herpes zoster"
+    },
+    {
+      "id": "mcq_t9_061",
+      "topicId": "t9",
+      "sectionId": "t9-quiz",
+      "question": "KOH examination shows branching septate hyphae. Most likely organism group?",
+      "options": [
+        "A. Candida",
+        "B. Dermatophytes",
+        "C. Malassezia",
+        "D. HSV"
+      ],
+      "correctAnswer": "B. Dermatophytes"
+    },
+    {
+      "id": "mcq_t9_062",
+      "topicId": "t9",
+      "sectionId": "t9-quiz",
+      "question": "A patient has nocturnal itching and burrows in the finger webs. Best diagnosis?",
+      "options": [
+        "A. Pediculosis",
+        "B. Scabies",
+        "C. Tinea manuum",
+        "D. Urticaria"
+      ],
+      "correctAnswer": "B. Scabies"
+    },
+    {
+      "id": "mcq_t9_063",
+      "topicId": "t9",
+      "sectionId": "t9-quiz",
+      "question": "Which finding is most characteristic of candidal intertrigo?",
+      "options": [
+        "A. Central clearing",
+        "B. Satellite pustules",
+        "C. Dermatomal distribution",
+        "D. Honey-colored crust"
+      ],
+      "correctAnswer": "B. Satellite pustules"
+    },
+    {
+      "id": "mcq_t9_064",
+      "topicId": "t9",
+      "sectionId": "t9-quiz",
+      "question": "An elderly patient develops severe pain followed by a unilateral vesicular rash on the forehead and nose. What is the key concern?",
+      "options": [
+        "A. Post-streptococcal GN",
+        "B. Ophthalmic zoster",
+        "C. Tinea faciei",
+        "D. Contact dermatitis"
+      ],
+      "correctAnswer": "B. Ophthalmic zoster"
+    },
+    {
+      "id": "mcq_t9b_001",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "A patient develops a chronic ulcer with a raised indurated border after a sandfly bite in an endemic region. Diagnosis?",
+      "options": [
+        "Cutaneous TB",
+        "Cutaneous leishmaniasis",
+        "Ecthyma",
+        "Anthrax"
+      ],
+      "correctAnswer": "Cutaneous leishmaniasis"
+    },
+    {
+      "id": "mcq_t9b_002",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "A gardener develops nodules ascending along lymphatic vessels after a thorn injury. Most likely organism?",
+      "options": [
+        "Sporothrix schenckii",
+        "Candida albicans",
+        "M. leprae",
+        "Trichophyton"
+      ],
+      "correctAnswer": "Sporothrix schenckii"
+    },
+    {
+      "id": "mcq_t9b_003",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "A patient has a hypopigmented patch with definite sensory loss and thickening of a peripheral nerve. What is the most likely diagnosis?",
+      "options": [
+        "Vitiligo",
+        "Leprosy",
+        "Pityriasis alba",
+        "Tinea versicolor"
+      ],
+      "correctAnswer": "Leprosy"
+    },
+    {
+      "id": "mcq_t9b_004",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "Which test is NOT used to establish the diagnosis of leprosy?",
+      "options": [
+        "Slit-skin smear",
+        "Skin biopsy",
+        "Clinical sensory examination",
+        "Lepromin test"
+      ],
+      "correctAnswer": "Lepromin test"
+    },
+    {
+      "id": "mcq_t9b_005",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "A patient with lepromatous leprosy develops fever and crops of painful erythematous subcutaneous nodules. Diagnosis?",
+      "options": [
+        "Type 1 reaction",
+        "ENL (Type 2 reaction)",
+        "Cellulitis",
+        "Erythema multiforme"
+      ],
+      "correctAnswer": "ENL (Type 2 reaction)"
+    },
+    {
+      "id": "mcq_t9b_006",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "A chronic cervical lymph-node TB infection extends into the overlying skin, producing ulcers and draining sinuses. Diagnosis?",
+      "options": [
+        "Lupus vulgaris",
+        "Scrofuloderma",
+        "TB verrucosa cutis",
+        "Cutis orificialis"
+      ],
+      "correctAnswer": "Scrofuloderma"
+    },
+    {
+      "id": "mcq_t9b_007",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "Apple-jelly nodules on diascopy are characteristic of:",
+      "options": [
+        "Lupus vulgaris",
+        "Scrofuloderma",
+        "SCC",
+        "Leprosy"
+      ],
+      "correctAnswer": "Lupus vulgaris"
+    },
+    {
+      "id": "mcq_t9b_008",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "A painless ulcer with undermined edges is associated with:",
+      "options": [
+        "M. marinum",
+        "M. ulcerans",
+        "M. leprae",
+        "M. tuberculosis verrucosa cutis"
+      ],
+      "correctAnswer": "M. ulcerans"
+    },
+    {
+      "id": "mcq_t9b_009",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "A fish-tank owner develops nodules on the hand with proximal lymphatic spread. Likely cause?",
+      "options": [
+        "M. marinum",
+        "M. ulcerans",
+        "M. leprae",
+        "S. pyogenes"
+      ],
+      "correctAnswer": "M. marinum"
+    },
+    {
+      "id": "mcq_t9b_010",
+      "topicId": "t9b",
+      "sectionId": "t9b-quiz",
+      "question": "Which statement about MDT in leprosy is correct?",
+      "options": [
+        "Treatment must stop during every reaction",
+        "Only rifampicin is needed",
+        "MDT generally continues during leprosy reactions",
+        "Established nerve damage always reverses after treatment"
+      ],
+      "correctAnswer": "MDT generally continues during leprosy reactions"
+    },
+    {
+      "id": "mcq_t10_065",
+      "topicId": "t10",
+      "sectionId": "t10-quiz",
+      "question": "A pearly papule with rolled borders and surface telangiectasia is most suggestive of:",
+      "options": [
+        "A. SCC",
+        "B. BCC",
+        "C. Melanoma",
+        "D. Actinic keratosis"
+      ],
+      "correctAnswer": "B. BCC"
+    },
+    {
+      "id": "mcq_t10_066",
+      "topicId": "t10",
+      "sectionId": "t10-quiz",
+      "question": "The most important histological prognostic factor in primary cutaneous melanoma is:",
+      "options": [
+        "A. Tumor color",
+        "B. Breslow thickness",
+        "C. Patient's sex",
+        "D. Lesion diameter alone"
+      ],
+      "correctAnswer": "B. Breslow thickness"
+    },
+    {
+      "id": "mcq_t10_067",
+      "topicId": "t10",
+      "sectionId": "t10-quiz",
+      "question": "A rough, gritty lesion on a sun-exposed scalp is most likely:",
+      "options": [
+        "A. Seborrheic keratosis",
+        "B. Actinic keratosis",
+        "C. Dermatofibroma",
+        "D. Melanoma"
+      ],
+      "correctAnswer": "B. Actinic keratosis"
+    },
+    {
+      "id": "mcq_t10_068",
+      "topicId": "t10",
+      "sectionId": "t10-quiz",
+      "question": "Bowen disease represents:",
+      "options": [
+        "A. Invasive SCC",
+        "B. SCC in situ",
+        "C. BCC",
+        "D. Melanoma in situ"
+      ],
+      "correctAnswer": "B. SCC in situ"
+    },
+    {
+      "id": "mcq_t10_069",
+      "topicId": "t10",
+      "sectionId": "t10-quiz",
+      "question": "Which skin cancer has the greatest tendency for distant metastasis?",
+      "options": [
+        "A. BCC",
+        "B. SCC",
+        "C. Melanoma",
+        "D. Seborrheic keratosis"
+      ],
+      "correctAnswer": "C. Melanoma"
+    },
+    {
+      "id": "mcq_t10_070",
+      "topicId": "t10",
+      "sectionId": "t10-quiz",
+      "question": "A rapidly growing crateriform nodule with a central keratin plug suggests:",
+      "options": [
+        "A. Keratoacanthoma",
+        "B. Lipoma",
+        "C. Cherry angioma",
+        "D. Intradermal nevus"
+      ],
+      "correctAnswer": "A. Keratoacanthoma"
+    }
+  ]
+}
