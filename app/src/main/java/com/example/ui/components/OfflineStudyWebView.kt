@@ -18,7 +18,9 @@ import java.util.concurrent.atomic.AtomicBoolean
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.viewinterop.AndroidView
@@ -168,11 +170,13 @@ fun OfflineStudyWebView(
     onTopicChanged: (String) -> Unit,
     onLightboxStateChanged: (Boolean) -> Unit,
     onQuizScored: (String, Int, Int) -> Unit,
+    onVerticalScrollChanged: (scrollYDp: Float, deltaYDp: Float) -> Unit = { _, _ -> },
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
     val mainHandler = remember { Handler(Looper.getMainLooper()) }
     val readySignaled = remember { AtomicBoolean(false) }
+    val latestOnVerticalScrollChanged by rememberUpdatedState(onVerticalScrollChanged)
 
     val signalReadyOnce = remember(onContentReady) {
         {
@@ -225,6 +229,12 @@ fun OfflineStudyWebView(
                 ),
                 "DermBridge"
             )
+            val density = context.resources.displayMetrics.density.coerceAtLeast(1f)
+            setOnScrollChangeListener { _, _, scrollY, _, oldScrollY ->
+                val scrollYDp = scrollY / density
+                val deltaYDp = (scrollY - oldScrollY) / density
+                latestOnVerticalScrollChanged(scrollYDp, deltaYDp)
+            }
             loadUrl(LOCAL_ENTRY_URL)
         }
     }
@@ -244,8 +254,8 @@ fun OfflineStudyWebView(
                         append("window.DermApp.setFontSize(${JSONObject.quote(p.textSize.jsKey)});")
                         append("window.DermApp.setDensity(${JSONObject.quote(p.density.jsKey)});")
                         append("window.DermApp.setImageMode(${JSONObject.quote(p.imageMode.jsKey)});")
-                        if (p.activeTopic != "all") {
-                            append("window.DermApp.setTopic(${JSONObject.quote(p.activeTopic)});")
+                        if (p.activeTopic != "all" || cmd.restoreScrollYDp > 0f) {
+                            append("window.DermApp.setTopic(${JSONObject.quote(p.activeTopic)}, ${cmd.restoreScrollYDp});")
                         }
                         append("}")
                     }
@@ -259,7 +269,7 @@ fun OfflineStudyWebView(
                 is WebViewCommand.SetImageMode ->
                     "window.DermApp && window.DermApp.setImageMode(${JSONObject.quote(cmd.mode.jsKey)});"
                 is WebViewCommand.SetTopic ->
-                    "window.DermApp && window.DermApp.setTopic(${JSONObject.quote(cmd.topicId)});"
+                    "window.DermApp && window.DermApp.setTopic(${JSONObject.quote(cmd.topicId)}, ${cmd.restoreScrollYDp});"
                 is WebViewCommand.SetSearch ->
                     "window.DermApp && window.DermApp.setSearch(${JSONObject.quote(cmd.query)});"
                 is WebViewCommand.JumpSearchMatch ->

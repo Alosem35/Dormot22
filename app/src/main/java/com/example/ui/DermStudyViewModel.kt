@@ -36,12 +36,12 @@ enum class ActiveSheet {
 }
 
 sealed interface WebViewCommand {
-    data class ApplyAllPreferences(val prefs: StudyPreferences) : WebViewCommand
+    data class ApplyAllPreferences(val prefs: StudyPreferences, val restoreScrollYDp: Float = 0f) : WebViewCommand
     data class SetTheme(val theme: ReadingTheme) : WebViewCommand
     data class SetTextSize(val size: TextSizeOption) : WebViewCommand
     data class SetDensity(val density: CardDensityOption) : WebViewCommand
     data class SetImageMode(val mode: ImageDisplayMode) : WebViewCommand
-    data class SetTopic(val topicId: String) : WebViewCommand
+    data class SetTopic(val topicId: String, val restoreScrollYDp: Float = 0f) : WebViewCommand
     data class SetSearch(val query: String) : WebViewCommand
     data class JumpSearchMatch(val delta: Int) : WebViewCommand
     data class JumpToSection(val sectionId: String) : WebViewCommand
@@ -80,8 +80,23 @@ data class DermStudyUiState(
     val quizTimedEnabled: Boolean = false,
     val quizInstantFeedback: Boolean = true,
     val activeQuizSession: QuizSessionState? = null,
+    // Smartphone Scroll-Responsive Immersive Chrome
+    val isNotesChromeHidden: Boolean = false,
+    val isAtlasChromeHidden: Boolean = false,
     val snackbarMessage: String? = null
 ) {
+    val isNotesChromeEffectivelyHidden: Boolean
+        get() = isNotesChromeHidden && !isSearchActive && activeSheet == ActiveSheet.NONE && !isLightboxOpen
+
+    val isAtlasChromeEffectivelyHidden: Boolean
+        get() = isAtlasChromeHidden && spotterSession == null && selectedAtlasPhoto == null
+
+    val isActiveTabChromeHidden: Boolean
+        get() = when (activeTab) {
+            AppTab.NOTES -> isNotesChromeEffectivelyHidden
+            AppTab.ATLAS -> isAtlasChromeEffectivelyHidden
+            else -> false
+        }
     val orderedSections: List<TocSection>
         get() = topics.flatMap { it.sections }
 
@@ -151,6 +166,12 @@ class DermStudyViewModel(
     private var hasAppliedInitialPreferences = false
     private var allowScrollToPersistSection = false
     private var pendingJumpSectionId: String? = null
+    // Session-only per-topic scroll position memory (resets on app restart)
+    private val topicScrollPositionsDp = mutableMapOf<String, Float>()
+    private var currentNotesScrollYDp: Float = 0f
+    private var suppressTopicScrollSaveUntilMs: Long = 0L
+
+    private fun monotonicNowMs(): Long = System.nanoTime() / 1_000_000L
 
     init {
         viewModelScope.launch {
@@ -196,7 +217,11 @@ class DermStudyViewModel(
 
     private fun applyInitialPreferencesToWebView(prefs: StudyPreferences) {
         hasAppliedInitialPreferences = true
-        _commands.tryEmit(WebViewCommand.ApplyAllPreferences(prefs))
+        val savedTopicY = topicScrollPositionsDp[prefs.activeTopic] ?: 0f
+        if (savedTopicY > 0f) {
+            suppressTopicScrollSaveUntilMs = monotonicNowMs() + 450L
+        }
+        _commands.tryEmit(WebViewCommand.ApplyAllPreferences(prefs, savedTopicY))
         val queuedJump = pendingJumpSectionId
         if (queuedJump != null) {
             pendingJumpSectionId = null
@@ -205,7 +230,37 @@ class DermStudyViewModel(
     }
 
     fun selectTab(tab: AppTab) {
-        _uiState.update { it.copy(activeTab = tab) }
+        _uiState.update {
+            it.copy(
+                activeTab = tab,
+                isNotesChromeHidden = false,
+                isAtlasChromeHidden = false
+            )
+        }
+    }
+
+    fun setNotesChromeHidden(hidden: Boolean) {
+        _uiState.update { state ->
+            val next = hidden && !state.isSearchActive && state.activeSheet == ActiveSheet.NONE && !state.isLightboxOpen
+            if (state.isNotesChromeHidden == next) state else state.copy(isNotesChromeHidden = next)
+        }
+    }
+
+    fun setAtlasChromeHidden(hidden: Boolean) {
+        _uiState.update { state ->
+            val next = hidden && state.spotterSession == null && state.selectedAtlasPhoto == null
+            if (state.isAtlasChromeHidden == next) state else state.copy(isAtlasChromeHidden = next)
+        }
+    }
+
+    fun revealChrome() {
+        _uiState.update { state ->
+            if (!state.isNotesChromeHidden && !state.isAtlasChromeHidden) {
+                state
+            } else {
+                state.copy(isNotesChromeHidden = false, isAtlasChromeHidden = false)
+            }
+        }
     }
 
     fun onWebContentReady() {
@@ -217,8 +272,22 @@ class DermStudyViewModel(
                 activeSectionId = pendingJumpSectionId ?: prefs.lastSectionId
             )
         }
-        if (hasLoadedPreferences && !hasAppliedInitialPreferences) {
+        if (hasLoadedPreferences) {
             applyInitialPreferencesToWebView(prefs)
+        }
+    }
+
+    fun onNotesVerticalScrollChanged(scrollYDp: Float) {
+        val safeY = scrollYDp.coerceAtLeast(0f)
+        currentNotesScrollYDp = safeY
+        val state = _uiState.value
+        if (
+            state.isContentReady &&
+            !state.isSearchActive &&
+            state.searchQuery.isBlank() &&
+            monotonicNowMs() >= suppressTopicScrollSaveUntilMs
+        ) {
+            topicScrollPositionsDp[state.preferences.activeTopic] = safeY
         }
     }
 
@@ -277,6 +346,20 @@ class DermStudyViewModel(
 
     fun onWebTopicChanged(topicId: String) {
         val normalized = topicId.ifBlank { "all" }
+        val state = _uiState.value
+        val previousTopic = state.preferences.activeTopic
+        if (
+            previousTopic != normalized &&
+            !state.isSearchActive &&
+            state.searchQuery.isBlank() &&
+            monotonicNowMs() >= suppressTopicScrollSaveUntilMs
+        ) {
+            topicScrollPositionsDp[previousTopic] = currentNotesScrollYDp.coerceAtLeast(0f)
+        }
+        suppressTopicScrollSaveUntilMs = monotonicNowMs() + 360L
+        _uiState.update {
+            it.copy(preferences = it.preferences.copy(activeTopic = normalized))
+        }
         viewModelScope.launch { repository.setActiveTopic(normalized) }
     }
 
@@ -331,12 +414,45 @@ class DermStudyViewModel(
     }
 
     fun selectTopic(topicId: String) {
-        viewModelScope.launch { repository.setActiveTopic(topicId) }
-        _commands.tryEmit(WebViewCommand.SetTopic(topicId))
+        val normalized = topicId.ifBlank { "all" }
+        val state = _uiState.value
+        val currentTopic = state.preferences.activeTopic
+
+        if (normalized == currentTopic) {
+            // Re-tapping the currently selected topic scrolls smoothly back to the top of that topic
+            topicScrollPositionsDp[normalized] = 0f
+            currentNotesScrollYDp = 0f
+            suppressTopicScrollSaveUntilMs = monotonicNowMs() + 360L
+            scrollToTop()
+            return
+        }
+
+        if (
+            !state.isSearchActive &&
+            state.searchQuery.isBlank() &&
+            monotonicNowMs() >= suppressTopicScrollSaveUntilMs
+        ) {
+            topicScrollPositionsDp[currentTopic] = currentNotesScrollYDp.coerceAtLeast(0f)
+        }
+
+        val targetScrollY = topicScrollPositionsDp[normalized] ?: 0f
+        currentNotesScrollYDp = targetScrollY
+        suppressTopicScrollSaveUntilMs = monotonicNowMs() + 360L
+
+        _uiState.update {
+            it.copy(preferences = it.preferences.copy(activeTopic = normalized))
+        }
+        viewModelScope.launch { repository.setActiveTopic(normalized) }
+        _commands.tryEmit(WebViewCommand.SetTopic(normalized, targetScrollY))
     }
 
     fun setSearchActive(active: Boolean) {
-        _uiState.update { it.copy(isSearchActive = active) }
+        _uiState.update {
+            it.copy(
+                isSearchActive = active,
+                isNotesChromeHidden = if (active) false else it.isNotesChromeHidden
+            )
+        }
         if (!active && _uiState.value.searchQuery.isNotEmpty()) {
             updateSearchQuery("")
         }
@@ -355,9 +471,21 @@ class DermStudyViewModel(
 
     fun jumpToSection(sectionId: String) {
         if (sectionId.isBlank()) return
-        val sec = _uiState.value.allSectionsById[sectionId]
-        val currentTopic = _uiState.value.preferences.activeTopic
+        val state = _uiState.value
+        val sec = state.allSectionsById[sectionId]
+        val currentTopic = state.preferences.activeTopic
         if (sec != null && currentTopic != "all" && sec.topicId != currentTopic) {
+            if (
+                !state.isSearchActive &&
+                state.searchQuery.isBlank() &&
+                monotonicNowMs() >= suppressTopicScrollSaveUntilMs
+            ) {
+                topicScrollPositionsDp[currentTopic] = currentNotesScrollYDp.coerceAtLeast(0f)
+            }
+            suppressTopicScrollSaveUntilMs = monotonicNowMs() + 450L
+            _uiState.update {
+                it.copy(preferences = it.preferences.copy(activeTopic = "all"))
+            }
             viewModelScope.launch { repository.setActiveTopic("all") }
         }
         if (_uiState.value.searchQuery.isNotEmpty()) {
@@ -407,6 +535,11 @@ class DermStudyViewModel(
     }
 
     fun scrollToTop() {
+        val currentTopic = _uiState.value.preferences.activeTopic
+        topicScrollPositionsDp[currentTopic] = 0f
+        currentNotesScrollYDp = 0f
+        suppressTopicScrollSaveUntilMs = monotonicNowMs() + 360L
+        _uiState.update { it.copy(isNotesChromeHidden = false) }
         _commands.tryEmit(WebViewCommand.ScrollToTop)
     }
 
@@ -459,11 +592,11 @@ class DermStudyViewModel(
 
     // Atlas & OSCE Spotter Quiz
     fun setAtlasTopicFilter(topicId: String) {
-        _uiState.update { it.copy(atlasTopicFilter = topicId) }
+        _uiState.update { it.copy(atlasTopicFilter = topicId, isAtlasChromeHidden = false) }
     }
 
     fun setAtlasSearchQuery(query: String) {
-        _uiState.update { it.copy(atlasSearchQuery = query) }
+        _uiState.update { it.copy(atlasSearchQuery = query, isAtlasChromeHidden = false) }
     }
 
     fun openAtlasPhoto(photo: ClinicalImageItem) {
@@ -711,7 +844,7 @@ class DermStudyViewModel(
     }
 
     fun openSheet(sheet: ActiveSheet) {
-        _uiState.update { it.copy(activeSheet = sheet) }
+        _uiState.update { it.copy(activeSheet = sheet, isNotesChromeHidden = false) }
     }
 
     fun dismissSheet() {

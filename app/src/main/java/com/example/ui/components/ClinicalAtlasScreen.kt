@@ -1,6 +1,14 @@
 package com.example.ui.components
 
+import android.os.SystemClock
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -13,10 +21,14 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -26,6 +38,7 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -36,6 +49,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.PhotoLibrary
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Search
@@ -55,22 +69,33 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
+import androidx.compose.ui.input.nestedscroll.NestedScrollSource
+import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -81,6 +106,7 @@ import com.example.data.SpotterSessionState
 import com.example.data.TocTopic
 import com.example.ui.theme.EmeraldAccent
 import com.example.ui.theme.RoseAccent
+import kotlinx.coroutines.flow.distinctUntilChanged
 
 @Composable
 fun ClinicalAtlasTab(
@@ -91,6 +117,9 @@ fun ClinicalAtlasTab(
     selectedTopic: String,
     searchQuery: String,
     spotterSession: SpotterSessionState?,
+    isCompactPhone: Boolean = false,
+    isChromeHidden: Boolean = false,
+    onChromeHiddenChange: (Boolean) -> Unit = {},
     onSelectTopic: (String) -> Unit,
     onSearchChange: (String) -> Unit,
     onOpenPhoto: (ClinicalImageItem) -> Unit,
@@ -119,163 +148,319 @@ fun ClinicalAtlasTab(
     }
 
     val topicLabelMap = remember(topics) { topics.associate { it.id to it.shortTitle } }
+    val gridState = rememberLazyGridState()
+    val density = LocalDensity.current
+    val topHideThresholdPx = with(density) { 96.dp.toPx() }
+    val downwardTriggerPx = with(density) { 40.dp.toPx() }
+    val nearTopThresholdPx = with(density) { 36.dp.toPx() }
 
-    Column(
+    var isSearchFocused by remember { mutableStateOf(false) }
+    var lastTransitionAtMs by remember { mutableLongStateOf(0L) }
+    var downwardAccumPx by remember { mutableFloatStateOf(0f) }
+
+    val effectiveChromeHidden = isCompactPhone && isChromeHidden && !isSearchFocused && images.isNotEmpty()
+    val latestIsCompactPhone by rememberUpdatedState(isCompactPhone)
+    val latestEffectiveHidden by rememberUpdatedState(effectiveChromeHidden)
+    val latestIsSearchFocused by rememberUpdatedState(isSearchFocused)
+    val latestHasImages by rememberUpdatedState(images.isNotEmpty())
+    val latestOnChromeHiddenChange by rememberUpdatedState(onChromeHiddenChange)
+
+    LaunchedEffect(images.isEmpty(), isSearchFocused) {
+        if ((images.isEmpty() || isSearchFocused) && isChromeHidden) {
+            downwardAccumPx = 0f
+            lastTransitionAtMs = SystemClock.uptimeMillis()
+            latestOnChromeHiddenChange(false)
+        }
+    }
+
+    LaunchedEffect(gridState) {
+        snapshotFlow { gridState.firstVisibleItemIndex to gridState.firstVisibleItemScrollOffset }
+            .distinctUntilChanged()
+            .collect { (index, offset) ->
+                if (index == 0 && offset <= nearTopThresholdPx) {
+                    downwardAccumPx = 0f
+                    if (latestEffectiveHidden) {
+                        lastTransitionAtMs = SystemClock.uptimeMillis()
+                        latestOnChromeHiddenChange(false)
+                    }
+                }
+            }
+    }
+
+    val atlasScrollConnection = remember(gridState, topHideThresholdPx, downwardTriggerPx) {
+        object : NestedScrollConnection {
+            override fun onPreScroll(available: Offset, source: NestedScrollSource): Offset {
+                if (source != NestedScrollSource.UserInput) return Offset.Zero
+                if (!latestIsCompactPhone || latestIsSearchFocused || !latestHasImages) return Offset.Zero
+
+                val downwardDelta = -available.y
+                val elapsed = SystemClock.uptimeMillis() - lastTransitionAtMs
+                if (elapsed < 320L) return Offset.Zero
+
+                if (downwardDelta > 0f) {
+                    downwardAccumPx += downwardDelta
+                    val pastTopThreshold = gridState.firstVisibleItemIndex > 0 ||
+                        gridState.firstVisibleItemScrollOffset >= topHideThresholdPx
+                    if (!latestEffectiveHidden && pastTopThreshold && downwardAccumPx >= downwardTriggerPx) {
+                        lastTransitionAtMs = SystemClock.uptimeMillis()
+                        downwardAccumPx = 0f
+                        latestOnChromeHiddenChange(true)
+                    }
+                } else if (downwardDelta < -4f) {
+                    // User scrolled upward mid-grid: reset downward accumulator but keep chrome hidden
+                    downwardAccumPx = 0f
+                }
+                return Offset.Zero
+            }
+        }
+    }
+
+    Box(
         modifier = modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
     ) {
-        // Clinical Luxury Gradient Header
-        LuxuryGradientHeader(
-            eyebrow = "Dermatology Visual Archive",
-            title = stringResource(R.string.atlas_title),
-            subtitle = "${images.size} photos • ${masteredPhotoIds.size}/$totalPhotoCount mastered",
-            trailingAction = {
-                Button(
-                    onClick = { onStartSpotter(false) },
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = Color.White,
-                        contentColor = Color(0xFF064E3B)
-                    ),
-                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
-                    modifier = Modifier.testTag("start_spotter_button")
-                ) {
-                    Icon(
-                        imageVector = Icons.Outlined.School,
-                        contentDescription = null,
-                        modifier = Modifier.size(18.dp)
-                    )
-                    Spacer(modifier = Modifier.width(6.dp))
-                    Text(
-                        text = stringResource(R.string.atlas_start_spotter),
-                        style = MaterialTheme.typography.labelLarge,
-                        fontWeight = FontWeight.Bold,
-                        maxLines = 1,
-                        softWrap = false
-                    )
-                }
-            }
-        )
-
-        // Search & Topic Filter Bar
-        Surface(
-            color = MaterialTheme.colorScheme.surface,
-            tonalElevation = 1.dp
-        ) {
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 10.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp)
+        Column(modifier = Modifier.fillMaxSize()) {
+            // Safe status-bar backdrop when the dark gradient header collapses on phones
+            AnimatedVisibility(
+                visible = effectiveChromeHidden,
+                enter = expandVertically(animationSpec = tween(220)) + fadeIn(animationSpec = tween(180)),
+                exit = shrinkVertically(animationSpec = tween(200)) + fadeOut(animationSpec = tween(150))
             ) {
-                OutlinedTextField(
-                    value = searchQuery,
-                    onValueChange = onSearchChange,
-                    placeholder = {
-                        Text(
-                            text = stringResource(R.string.atlas_search_hint),
-                            style = MaterialTheme.typography.bodyMedium,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
-                        )
-                    },
-                    leadingIcon = {
-                        Icon(
-                            imageVector = Icons.Filled.Search,
-                            contentDescription = null
-                        )
-                    },
-                    trailingIcon = {
-                        if (searchQuery.isNotEmpty()) {
-                            IconButton(onClick = { onSearchChange("") }) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(MaterialTheme.colorScheme.background)
+                        .statusBarsPadding()
+                )
+            }
+
+            // Collapsible Gradient Header + Search & Topic Filter Bar
+            AnimatedVisibility(
+                visible = !effectiveChromeHidden,
+                enter = expandVertically(animationSpec = tween(240), expandFrom = Alignment.Bottom) +
+                    fadeIn(animationSpec = tween(200)),
+                exit = shrinkVertically(animationSpec = tween(220), shrinkTowards = Alignment.Bottom) +
+                    fadeOut(animationSpec = tween(160))
+            ) {
+                Column(modifier = Modifier.fillMaxWidth()) {
+                    // Clinical Luxury Gradient Header
+                    LuxuryGradientHeader(
+                        eyebrow = "Dermatology Visual Archive",
+                        title = stringResource(R.string.atlas_title),
+                        subtitle = "${images.size} photos • ${masteredPhotoIds.size}/$totalPhotoCount mastered",
+                        trailingAction = {
+                            Button(
+                                onClick = { onStartSpotter(false) },
+                                colors = ButtonDefaults.buttonColors(
+                                    containerColor = Color.White,
+                                    contentColor = Color(0xFF064E3B)
+                                ),
+                                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                                modifier = Modifier.testTag("start_spotter_button")
+                            ) {
                                 Icon(
-                                    imageVector = Icons.Filled.Close,
-                                    contentDescription = stringResource(R.string.nav_clear_search_desc)
+                                    imageVector = Icons.Outlined.School,
+                                    contentDescription = null,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                Spacer(modifier = Modifier.width(6.dp))
+                                Text(
+                                    text = stringResource(R.string.atlas_start_spotter),
+                                    style = MaterialTheme.typography.labelLarge,
+                                    fontWeight = FontWeight.Bold,
+                                    maxLines = 1,
+                                    softWrap = false
                                 )
                             }
                         }
-                    },
-                    singleLine = true,
-                    shape = RoundedCornerShape(12.dp),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("atlas_search_input")
-                )
+                    )
 
-                // Topic Filter Chips
-                LazyRow(
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    item(key = "all") {
-                        FilterChip(
-                            selected = selectedTopic == "all",
-                            onClick = { onSelectTopic("all") },
-                            label = { Text(stringResource(R.string.all_topics)) },
-                            colors = FilterChipDefaults.filterChipColors(
-                                selectedContainerColor = MaterialTheme.colorScheme.primary,
-                                selectedLabelColor = MaterialTheme.colorScheme.onPrimary
+                    // Search & Topic Filter Bar
+                    Surface(
+                        color = MaterialTheme.colorScheme.surface,
+                        tonalElevation = 1.dp
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 16.dp, vertical = 10.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            OutlinedTextField(
+                                value = searchQuery,
+                                onValueChange = onSearchChange,
+                                placeholder = {
+                                    Text(
+                                        text = stringResource(R.string.atlas_search_hint),
+                                        style = MaterialTheme.typography.bodyMedium,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                },
+                                leadingIcon = {
+                                    Icon(
+                                        imageVector = Icons.Filled.Search,
+                                        contentDescription = null
+                                    )
+                                },
+                                trailingIcon = {
+                                    if (searchQuery.isNotEmpty()) {
+                                        IconButton(onClick = { onSearchChange("") }) {
+                                            Icon(
+                                                imageVector = Icons.Filled.Close,
+                                                contentDescription = stringResource(R.string.nav_clear_search_desc)
+                                            )
+                                        }
+                                    }
+                                },
+                                singleLine = true,
+                                shape = RoundedCornerShape(12.dp),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .onFocusChanged { isSearchFocused = it.isFocused }
+                                    .testTag("atlas_search_input")
                             )
+
+                            // Topic Filter Chips
+                            LazyRow(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                item(key = "all") {
+                                    FilterChip(
+                                        selected = selectedTopic == "all",
+                                        onClick = { onSelectTopic("all") },
+                                        label = { Text(stringResource(R.string.all_topics)) },
+                                        colors = FilterChipDefaults.filterChipColors(
+                                            selectedContainerColor = MaterialTheme.colorScheme.primary,
+                                            selectedLabelColor = MaterialTheme.colorScheme.onPrimary
+                                        )
+                                    )
+                                }
+                                items(topics, key = { it.id }) { topic ->
+                                    FilterChip(
+                                        selected = selectedTopic == topic.id,
+                                        onClick = { onSelectTopic(topic.id) },
+                                        label = { Text(topic.shortTitle, maxLines = 1) },
+                                        colors = FilterChipDefaults.filterChipColors(
+                                            selectedContainerColor = MaterialTheme.colorScheme.primary,
+                                            selectedLabelColor = MaterialTheme.colorScheme.onPrimary
+                                        )
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            if (images.isEmpty()) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(32.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                        Icon(
+                            imageVector = Icons.Filled.PhotoLibrary,
+                            contentDescription = null,
+                            tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.5f),
+                            modifier = Modifier.size(48.dp)
+                        )
+                        Spacer(modifier = Modifier.height(12.dp))
+                        Text(
+                            text = stringResource(R.string.atlas_empty_title),
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onSurface
+                        )
+                        Spacer(modifier = Modifier.height(6.dp))
+                        Text(
+                            text = stringResource(R.string.atlas_empty_desc),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            textAlign = TextAlign.Center
                         )
                     }
-                    items(topics, key = { it.id }) { topic ->
-                        FilterChip(
-                            selected = selectedTopic == topic.id,
-                            onClick = { onSelectTopic(topic.id) },
-                            label = { Text(topic.shortTitle, maxLines = 1) },
-                            colors = FilterChipDefaults.filterChipColors(
-                                selectedContainerColor = MaterialTheme.colorScheme.primary,
-                                selectedLabelColor = MaterialTheme.colorScheme.onPrimary
-                            )
+                }
+            } else {
+                val navBarBottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
+                val bottomGridPadding = if (effectiveChromeHidden) {
+                    navBarBottom + 76.dp
+                } else {
+                    12.dp
+                }
+                LazyVerticalGrid(
+                    state = gridState,
+                    columns = GridCells.Adaptive(minSize = 140.dp),
+                    contentPadding = PaddingValues(
+                        start = 12.dp,
+                        top = 12.dp,
+                        end = 12.dp,
+                        bottom = bottomGridPadding
+                    ),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .nestedScroll(atlasScrollConnection)
+                ) {
+                    items(images, key = { it.id }) { photo ->
+                        val isMastered = photo.id in masteredPhotoIds
+                        AtlasPhotoCard(
+                            photo = photo,
+                            topicLabel = topicLabelMap[photo.topicId] ?: photo.topicId.uppercase(),
+                            isMastered = isMastered,
+                            onClick = { onOpenPhoto(photo) }
                         )
                     }
                 }
             }
         }
 
-        if (images.isEmpty()) {
-            Box(
+        // Floating Reveal Button when Atlas header, filters, and bottom navigation are hidden on phones
+        val revealContentDesc = stringResource(R.string.atlas_show_controls_desc)
+        AnimatedVisibility(
+            visible = effectiveChromeHidden,
+            enter = slideInVertically(animationSpec = tween(220)) { it / 2 } + fadeIn(animationSpec = tween(180)),
+            exit = slideOutVertically(animationSpec = tween(180)) { it / 2 } + fadeOut(animationSpec = tween(150)),
+            modifier = Modifier
+                .align(Alignment.BottomCenter)
+                .navigationBarsPadding()
+                .padding(bottom = 14.dp)
+        ) {
+            Surface(
+                onClick = {
+                    lastTransitionAtMs = SystemClock.uptimeMillis()
+                    downwardAccumPx = 0f
+                    onChromeHiddenChange(false)
+                },
+                shape = RoundedCornerShape(999.dp),
+                color = MaterialTheme.colorScheme.surface.copy(alpha = 0.95f),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+                tonalElevation = 4.dp,
+                shadowElevation = 10.dp,
                 modifier = Modifier
-                    .fillMaxSize()
-                    .padding(32.dp),
-                contentAlignment = Alignment.Center
+                    .heightIn(min = 48.dp)
+                    .semantics { contentDescription = revealContentDesc }
+                    .testTag("atlas_reveal_chrome_button")
             ) {
-                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Row(
+                    modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     Icon(
-                        imageVector = Icons.Filled.PhotoLibrary,
+                        imageVector = Icons.Filled.KeyboardArrowDown,
                         contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.5f),
-                        modifier = Modifier.size(48.dp)
+                        tint = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.size(20.dp)
                     )
-                    Spacer(modifier = Modifier.height(12.dp))
                     Text(
-                        text = stringResource(R.string.atlas_empty_title),
-                        style = MaterialTheme.typography.titleMedium,
+                        text = stringResource(R.string.atlas_show_controls),
+                        style = MaterialTheme.typography.labelLarge,
+                        fontWeight = FontWeight.SemiBold,
                         color = MaterialTheme.colorScheme.onSurface
-                    )
-                    Spacer(modifier = Modifier.height(6.dp))
-                    Text(
-                        text = stringResource(R.string.atlas_empty_desc),
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        textAlign = TextAlign.Center
-                    )
-                }
-            }
-        } else {
-            LazyVerticalGrid(
-                columns = GridCells.Adaptive(minSize = 140.dp),
-                contentPadding = PaddingValues(12.dp),
-                horizontalArrangement = Arrangement.spacedBy(10.dp),
-                verticalArrangement = Arrangement.spacedBy(10.dp),
-                modifier = Modifier.fillMaxSize()
-            ) {
-                items(images, key = { it.id }) { photo ->
-                    val isMastered = photo.id in masteredPhotoIds
-                    AtlasPhotoCard(
-                        photo = photo,
-                        topicLabel = topicLabelMap[photo.topicId] ?: photo.topicId.uppercase(),
-                        isMastered = isMastered,
-                        onClick = { onOpenPhoto(photo) }
                     )
                 }
             }

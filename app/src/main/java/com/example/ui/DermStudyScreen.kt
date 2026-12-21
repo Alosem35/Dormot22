@@ -1,12 +1,19 @@
 package com.example.ui
 
+import android.os.SystemClock
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.animateDpAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.animation.expandHorizontally
+import androidx.compose.animation.expandVertically
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.animation.shrinkHorizontally
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -18,6 +25,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -83,8 +91,11 @@ import androidx.compose.material3.rememberDrawerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
@@ -171,13 +182,33 @@ fun DermStudyScreen(viewModel: DermStudyViewModel) {
         }
     }
 
+    var notesChromeTransitionAtMs by remember { mutableLongStateOf(0L) }
+    var notesDownwardScrollAccumDp by remember { mutableFloatStateOf(0f) }
+
+    LaunchedEffect(drawerState.isOpen) {
+        if (drawerState.isOpen && uiState.isNotesChromeHidden) {
+            notesDownwardScrollAccumDp = 0f
+            notesChromeTransitionAtMs = SystemClock.uptimeMillis()
+            viewModel.setNotesChromeHidden(false)
+        }
+    }
+
     BoxWithConstraints(
         modifier = Modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
     ) {
         val isExpandedScreen = maxWidth >= 840.dp
+        val isCompactPhone = !isExpandedScreen
         val drawerWidth = minOf(maxWidth * 0.86f, 316.dp)
+        val isBottomBarVisible = isCompactPhone && !isFullScreenOverlayActive && !uiState.isActiveTabChromeHidden
+
+        LaunchedEffect(isExpandedScreen) {
+            if (isExpandedScreen) {
+                notesDownwardScrollAccumDp = 0f
+                viewModel.revealChrome()
+            }
+        }
 
         ModalNavigationDrawer(
             drawerState = drawerState,
@@ -259,7 +290,7 @@ fun DermStudyScreen(viewModel: DermStudyViewModel) {
                     snackbarHost = {
                         SnackbarHost(
                             hostState = snackbarHostState,
-                            modifier = if (isExpandedScreen || isFullScreenOverlayActive) {
+                            modifier = if (!isBottomBarVisible) {
                                 Modifier.navigationBarsPadding()
                             } else {
                                 Modifier
@@ -267,38 +298,48 @@ fun DermStudyScreen(viewModel: DermStudyViewModel) {
                         )
                     },
                     bottomBar = {
-                        if (!isExpandedScreen && !isFullScreenOverlayActive) {
-                            Column {
-                                HorizontalDivider(
-                                    thickness = 0.75.dp,
-                                    color = MaterialTheme.colorScheme.outlineVariant
-                                )
-                                NavigationBar(
-                                    containerColor = MaterialTheme.colorScheme.surface,
-                                    tonalElevation = 0.dp,
-                                    windowInsets = WindowInsets.navigationBars
-                                ) {
-                                    NAV_ITEMS.forEach { item ->
-                                        val selected = uiState.activeTab == item.tab
-                                        NavigationBarItem(
-                                            selected = selected,
-                                            onClick = { viewModel.selectTab(item.tab) },
-                                            icon = {
-                                                NavTabIcon(
-                                                    item = item,
-                                                    missedCount = uiState.preferences.missedMcqIds.size
-                                                )
-                                            },
-                                            label = {
-                                                Text(
-                                                    text = stringResource(item.labelRes),
-                                                    maxLines = 1,
-                                                    softWrap = false,
-                                                    overflow = TextOverflow.Ellipsis
-                                                )
-                                            },
-                                            modifier = Modifier.testTag(item.testTag)
-                                        )
+                        if (isCompactPhone && !isFullScreenOverlayActive) {
+                            AnimatedVisibility(
+                                visible = !uiState.isActiveTabChromeHidden,
+                                enter = slideInVertically(animationSpec = tween(240)) { it } +
+                                    expandVertically(animationSpec = tween(240), expandFrom = Alignment.Top) +
+                                    fadeIn(animationSpec = tween(200)),
+                                exit = slideOutVertically(animationSpec = tween(220)) { it } +
+                                    shrinkVertically(animationSpec = tween(220), shrinkTowards = Alignment.Top) +
+                                    fadeOut(animationSpec = tween(160))
+                            ) {
+                                Column {
+                                    HorizontalDivider(
+                                        thickness = 0.75.dp,
+                                        color = MaterialTheme.colorScheme.outlineVariant
+                                    )
+                                    NavigationBar(
+                                        containerColor = MaterialTheme.colorScheme.surface,
+                                        tonalElevation = 0.dp,
+                                        windowInsets = WindowInsets.navigationBars
+                                    ) {
+                                        NAV_ITEMS.forEach { item ->
+                                            val selected = uiState.activeTab == item.tab
+                                            NavigationBarItem(
+                                                selected = selected,
+                                                onClick = { viewModel.selectTab(item.tab) },
+                                                icon = {
+                                                    NavTabIcon(
+                                                        item = item,
+                                                        missedCount = uiState.preferences.missedMcqIds.size
+                                                    )
+                                                },
+                                                label = {
+                                                    Text(
+                                                        text = stringResource(item.labelRes),
+                                                        maxLines = 1,
+                                                        softWrap = false,
+                                                        overflow = TextOverflow.Ellipsis
+                                                    )
+                                                },
+                                                modifier = Modifier.testTag(item.testTag)
+                                            )
+                                        }
                                     }
                                 }
                             }
@@ -312,6 +353,7 @@ fun DermStudyScreen(viewModel: DermStudyViewModel) {
                     ) {
                         // LAYER 1: Persistent Notes Reader (kept alive so WebView never reloads on tab switch)
                         val notesVisible = uiState.activeTab == AppTab.NOTES
+                        val isNotesHeaderCollapsed = isCompactPhone && uiState.isNotesChromeEffectivelyHidden
                         Column(
                             modifier = Modifier
                                 .fillMaxSize()
@@ -320,17 +362,29 @@ fun DermStudyScreen(viewModel: DermStudyViewModel) {
                         ) {
                             StudyTopChrome(
                                 uiState = uiState,
+                                isHeaderCollapsed = isNotesHeaderCollapsed,
+                                onRevealChrome = {
+                                    notesDownwardScrollAccumDp = 0f
+                                    notesChromeTransitionAtMs = SystemClock.uptimeMillis()
+                                    viewModel.setNotesChromeHidden(false)
+                                },
                                 onOpenDrawer = { scope.launch { drawerState.open() } },
                                 onToggleSearch = { viewModel.setSearchActive(!uiState.isSearchActive) },
                                 onSearchQueryChange = viewModel::updateSearchQuery,
                                 onJumpSearchMatch = viewModel::jumpSearchMatch,
                                 onOpenBookmarks = { viewModel.openSheet(ActiveSheet.BOOKMARKS) },
                                 onOpenAppearance = { viewModel.openSheet(ActiveSheet.APPEARANCE) },
-                                onSelectTopic = viewModel::selectTopic
+                                onSelectTopic = { topicId ->
+                                    notesDownwardScrollAccumDp = 0f
+                                    notesChromeTransitionAtMs = SystemClock.uptimeMillis()
+                                    viewModel.selectTopic(topicId)
+                                }
                             )
 
                             // Optional Resume Reading Banner
-                            AnimatedVisibility(visible = uiState.showResumeBanner && uiState.isContentReady) {
+                            AnimatedVisibility(
+                                visible = uiState.showResumeBanner && uiState.isContentReady && !isNotesHeaderCollapsed
+                            ) {
                                 val targetTitle = uiState.allSectionsById[uiState.resumeTargetSectionId]?.title
                                 if (targetTitle != null) {
                                     Surface(
@@ -397,6 +451,47 @@ fun DermStudyScreen(viewModel: DermStudyViewModel) {
                                     onTopicChanged = viewModel::onWebTopicChanged,
                                     onLightboxStateChanged = viewModel::onLightboxStateChanged,
                                     onQuizScored = viewModel::onQuizScored,
+                                    onVerticalScrollChanged = { scrollYDp, deltaYDp ->
+                                        if (notesVisible && uiState.isContentReady) {
+                                            viewModel.onNotesVerticalScrollChanged(scrollYDp)
+                                        }
+                                        if (
+                                            isCompactPhone &&
+                                            notesVisible &&
+                                            uiState.isContentReady &&
+                                            !uiState.isSearchActive &&
+                                            !drawerState.isOpen &&
+                                            uiState.activeSheet == ActiveSheet.NONE &&
+                                            !uiState.isLightboxOpen
+                                        ) {
+                                            if (scrollYDp <= 36f) {
+                                                notesDownwardScrollAccumDp = 0f
+                                                if (uiState.isNotesChromeHidden) {
+                                                    notesChromeTransitionAtMs = SystemClock.uptimeMillis()
+                                                    viewModel.setNotesChromeHidden(false)
+                                                }
+                                            } else {
+                                                val elapsed = SystemClock.uptimeMillis() - notesChromeTransitionAtMs
+                                                if (elapsed >= 320L) {
+                                                    if (deltaYDp > 0f) {
+                                                        notesDownwardScrollAccumDp += deltaYDp
+                                                        if (
+                                                            !uiState.isNotesChromeHidden &&
+                                                            scrollYDp >= 96f &&
+                                                            notesDownwardScrollAccumDp >= 40f
+                                                        ) {
+                                                            notesChromeTransitionAtMs = SystemClock.uptimeMillis()
+                                                            notesDownwardScrollAccumDp = 0f
+                                                            viewModel.setNotesChromeHidden(true)
+                                                        }
+                                                    } else if (deltaYDp < -4f) {
+                                                        // Keep chrome hidden on mid-page upward scroll until near top or reveal tap
+                                                        notesDownwardScrollAccumDp = 0f
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    },
                                     modifier = Modifier.fillMaxSize()
                                 )
 
@@ -419,8 +514,16 @@ fun DermStudyScreen(viewModel: DermStudyViewModel) {
                                     }
                                 }
 
-                                // Compact Floating Bottom Action Dock (replaces scattered edge buttons)
+                                // Compact Floating Bottom Action Dock (stays visible on scroll; smoothly clears system nav bar)
                                 if (notesVisible && !uiState.isLightboxOpen && uiState.isContentReady) {
+                                    val navBarBottomDp = WindowInsets.navigationBars
+                                        .asPaddingValues()
+                                        .calculateBottomPadding()
+                                    val dockExtraBottomPadding by animateDpAsState(
+                                        targetValue = if (!isBottomBarVisible) navBarBottomDp else 0.dp,
+                                        animationSpec = tween(220),
+                                        label = "dockNavBarClearance"
+                                    )
                                     NotesFloatingActionDock(
                                         hasNote = uiState.hasCurrentSectionNote,
                                         isMastered = uiState.isCurrentSectionMastered,
@@ -430,11 +533,20 @@ fun DermStudyScreen(viewModel: DermStudyViewModel) {
                                         onOpenNote = { viewModel.openNoteEditor(uiState.activeSectionId) },
                                         onToggleMastered = viewModel::toggleCurrentSectionMastered,
                                         onToggleBookmark = viewModel::toggleCurrentSectionBookmark,
-                                        onScrollToTop = viewModel::scrollToTop,
+                                        onScrollToTop = {
+                                            notesDownwardScrollAccumDp = 0f
+                                            notesChromeTransitionAtMs = SystemClock.uptimeMillis()
+                                            viewModel.scrollToTop()
+                                        },
                                         onNextSection = { viewModel.stepToAdjacentSection(1) },
                                         modifier = Modifier
                                             .align(Alignment.BottomCenter)
-                                            .padding(horizontal = 8.dp, vertical = 12.dp)
+                                            .padding(
+                                                start = 8.dp,
+                                                top = 12.dp,
+                                                end = 8.dp,
+                                                bottom = 12.dp + dockExtraBottomPadding
+                                            )
                                     )
                                 }
                             }
@@ -452,6 +564,9 @@ fun DermStudyScreen(viewModel: DermStudyViewModel) {
                                     selectedTopic = uiState.atlasTopicFilter,
                                     searchQuery = uiState.atlasSearchQuery,
                                     spotterSession = uiState.spotterSession,
+                                    isCompactPhone = isCompactPhone,
+                                    isChromeHidden = uiState.isAtlasChromeHidden,
+                                    onChromeHiddenChange = viewModel::setAtlasChromeHidden,
                                     onSelectTopic = viewModel::setAtlasTopicFilter,
                                     onSearchChange = viewModel::setAtlasSearchQuery,
                                     onOpenPhoto = viewModel::openAtlasPhoto,
@@ -591,6 +706,8 @@ private fun NavTabIcon(
 @Composable
 private fun StudyTopChrome(
     uiState: DermStudyUiState,
+    isHeaderCollapsed: Boolean,
+    onRevealChrome: () -> Unit,
     onOpenDrawer: () -> Unit,
     onToggleSearch: () -> Unit,
     onSearchQueryChange: (String) -> Unit,
@@ -605,16 +722,23 @@ private fun StudyTopChrome(
         shadowElevation = 2.dp
     ) {
         Column(modifier = Modifier.statusBarsPadding()) {
-            BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-                val showBrandBadge = maxWidth >= 400.dp
+            AnimatedVisibility(
+                visible = !isHeaderCollapsed,
+                enter = expandVertically(animationSpec = tween(240), expandFrom = Alignment.Bottom) +
+                    fadeIn(animationSpec = tween(200)),
+                exit = shrinkVertically(animationSpec = tween(220), shrinkTowards = Alignment.Bottom) +
+                    fadeOut(animationSpec = tween(160))
+            ) {
+                BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+                    val showBrandBadge = maxWidth >= 400.dp
 
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = 56.dp)
-                        .padding(horizontal = 4.dp, vertical = 2.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 56.dp)
+                            .padding(horizontal = 4.dp, vertical = 2.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
                     if (uiState.isSearchActive) {
                         SearchBarRow(
                             query = uiState.searchQuery,
@@ -732,53 +856,98 @@ private fun StudyTopChrome(
                             )
                         }
                     }
+                    }
                 }
             }
 
-            // Topic Filter Chips Strip
-            if (uiState.topics.isNotEmpty()) {
-                LazyRow(
+            // Pinned Topic Filter Chips Strip (+ Reveal Button when top header & bottom nav are hidden on phones)
+            if (uiState.topics.isNotEmpty() || isHeaderCollapsed) {
+                Row(
                     modifier = Modifier.fillMaxWidth(),
-                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 3.dp),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    verticalAlignment = Alignment.CenterVertically
                 ) {
-                    item(key = "all") {
-                        val selected = uiState.preferences.activeTopic == "all"
-                        FilterChip(
-                            selected = selected,
-                            onClick = { onSelectTopic("all") },
-                            label = {
-                                Text(
-                                    text = stringResource(R.string.all_topics),
-                                    style = MaterialTheme.typography.labelMedium
-                                )
-                            },
-                            colors = FilterChipDefaults.filterChipColors(
-                                selectedContainerColor = MaterialTheme.colorScheme.primary,
-                                selectedLabelColor = MaterialTheme.colorScheme.onPrimary
-                            ),
-                            modifier = Modifier.testTag("topic_chip_all")
-                        )
+                    AnimatedVisibility(
+                        visible = isHeaderCollapsed,
+                        enter = expandHorizontally(animationSpec = tween(220)) + fadeIn(animationSpec = tween(180)),
+                        exit = shrinkHorizontally(animationSpec = tween(180)) + fadeOut(animationSpec = tween(140))
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            IconButton(
+                                onClick = onRevealChrome,
+                                modifier = Modifier.testTag("notes_reveal_chrome_button")
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(34.dp)
+                                        .clip(CircleShape)
+                                        .background(MaterialTheme.colorScheme.primaryContainer),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Filled.KeyboardArrowDown,
+                                        contentDescription = stringResource(R.string.nav_show_bars_desc),
+                                        tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                                        modifier = Modifier.size(20.dp)
+                                    )
+                                }
+                            }
+                            VerticalDivider(
+                                modifier = Modifier.height(22.dp),
+                                color = MaterialTheme.colorScheme.outlineVariant
+                            )
+                        }
                     }
 
-                    items(uiState.topics, key = { it.id }) { topic ->
-                        val selected = uiState.preferences.activeTopic == topic.id
-                        FilterChip(
-                            selected = selected,
-                            onClick = { onSelectTopic(topic.id) },
-                            label = {
-                                Text(
-                                    text = topic.shortTitle,
-                                    style = MaterialTheme.typography.labelMedium,
-                                    maxLines = 1
-                                )
-                            },
-                            colors = FilterChipDefaults.filterChipColors(
-                                selectedContainerColor = MaterialTheme.colorScheme.primary,
-                                selectedLabelColor = MaterialTheme.colorScheme.onPrimary
+                    if (uiState.topics.isNotEmpty()) {
+                        LazyRow(
+                            modifier = Modifier.weight(1f),
+                            contentPadding = PaddingValues(
+                                start = if (isHeaderCollapsed) 8.dp else 12.dp,
+                                top = 3.dp,
+                                end = 12.dp,
+                                bottom = 3.dp
                             ),
-                            modifier = Modifier.testTag("topic_chip_${topic.id}")
-                        )
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            item(key = "all") {
+                                val selected = uiState.preferences.activeTopic == "all"
+                                FilterChip(
+                                    selected = selected,
+                                    onClick = { onSelectTopic("all") },
+                                    label = {
+                                        Text(
+                                            text = stringResource(R.string.all_topics),
+                                            style = MaterialTheme.typography.labelMedium
+                                        )
+                                    },
+                                    colors = FilterChipDefaults.filterChipColors(
+                                        selectedContainerColor = MaterialTheme.colorScheme.primary,
+                                        selectedLabelColor = MaterialTheme.colorScheme.onPrimary
+                                    ),
+                                    modifier = Modifier.testTag("topic_chip_all")
+                                )
+                            }
+
+                            items(uiState.topics, key = { it.id }) { topic ->
+                                val selected = uiState.preferences.activeTopic == topic.id
+                                FilterChip(
+                                    selected = selected,
+                                    onClick = { onSelectTopic(topic.id) },
+                                    label = {
+                                        Text(
+                                            text = topic.shortTitle,
+                                            style = MaterialTheme.typography.labelMedium,
+                                            maxLines = 1
+                                        )
+                                    },
+                                    colors = FilterChipDefaults.filterChipColors(
+                                        selectedContainerColor = MaterialTheme.colorScheme.primary,
+                                        selectedLabelColor = MaterialTheme.colorScheme.onPrimary
+                                    ),
+                                    modifier = Modifier.testTag("topic_chip_${topic.id}")
+                                )
+                            }
+                        }
                     }
                 }
             }

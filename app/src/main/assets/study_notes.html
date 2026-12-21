@@ -8776,6 +8776,8 @@
                 var emptyAllTopicsBtn = document.getElementById('emptyAllTopicsBtn');
 
                 var activeTopic = 'all';
+                var topicScrollPositions = Object.create(null);
+                var isRestoringTopicScroll = false;
                 var currentSearchQuery = '';
                 var searchDebounceTimer = null;
 
@@ -8944,12 +8946,56 @@
                     }
                 }
 
+                function restoreScrollPosition(targetY) {
+                    var clamped = Math.max(0, Number(targetY) || 0);
+                    var applyNow = function() {
+                        var maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+                        var finalY = Math.min(clamped, maxScroll);
+                        window.scrollTo(0, finalY);
+                        return finalY;
+                    };
+                    isRestoringTopicScroll = true;
+                    applyNow();
+                    requestAnimationFrame(function() {
+                        var finalY = applyNow();
+                        if (!currentSearchQuery.trim()) {
+                            topicScrollPositions[activeTopic] = finalY;
+                        }
+                        isRestoringTopicScroll = false;
+                        handleScroll();
+                    });
+                }
+
+                function switchToTopic(nextTopicId, explicitScrollY) {
+                    var normalized = nextTopicId || 'all';
+                    var hasExplicitY = typeof explicitScrollY === 'number' && !isNaN(explicitScrollY);
+                    if (normalized === activeTopic && !hasExplicitY) {
+                        topicScrollPositions[activeTopic] = 0;
+                        safeScrollToTop();
+                        return;
+                    }
+                    if (normalized === activeTopic && hasExplicitY) {
+                        updateTopicTabStyles();
+                        isRestoringTopicScroll = true;
+                        applyFilters();
+                        restoreScrollPosition(explicitScrollY);
+                        return;
+                    }
+                    if (!currentSearchQuery.trim()) {
+                        topicScrollPositions[activeTopic] = window.scrollY || window.pageYOffset || 0;
+                    }
+                    activeTopic = normalized;
+                    updateTopicTabStyles();
+                    isRestoringTopicScroll = true;
+                    applyFilters();
+                    var hasSavedJsY = Object.prototype.hasOwnProperty.call(topicScrollPositions, activeTopic);
+                    var targetY = hasSavedJsY ? topicScrollPositions[activeTopic] : (hasExplicitY ? explicitScrollY : 0);
+                    restoreScrollPosition(targetY);
+                }
+
                 topicTabs.forEach(function(tab) {
                     tab.addEventListener('click', function() {
-                        activeTopic = tab.dataset.topicFilter || 'all';
-                        updateTopicTabStyles();
-                        applyFilters();
-                        safeScrollToTop();
+                        switchToTopic(tab.dataset.topicFilter || 'all');
                     });
                 });
 
@@ -8984,9 +9030,7 @@
                 }
                 if (emptyAllTopicsBtn) {
                     emptyAllTopicsBtn.addEventListener('click', function() {
-                        activeTopic = 'all';
-                        updateTopicTabStyles();
-                        applyFilters();
+                        switchToTopic('all');
                         notifyBridge('onTopicChanged', 'all');
                     });
                 }
@@ -9060,6 +9104,9 @@
 
                 function handleScroll() {
                     var scrollY = window.scrollY || window.pageYOffset || 0;
+                    if (!isRestoringTopicScroll && !currentSearchQuery.trim()) {
+                        topicScrollPositions[activeTopic] = scrollY;
+                    }
                     var showTop = scrollY > 360;
                     if (scrollTopBtn) {
                         scrollTopBtn.classList.toggle('hidden', !showTop);
@@ -9220,11 +9267,8 @@
                         applyImageMode();
                         savePrefs();
                     },
-                    setTopic: function(topicId) {
-                        activeTopic = topicId || 'all';
-                        updateTopicTabStyles();
-                        applyFilters();
-                        safeScrollToTop();
+                    setTopic: function(topicId, restoreScrollY) {
+                        switchToTopic(topicId, restoreScrollY);
                     },
                     setSearch: function(query) {
                         setSearchQuery(query || '', null, true);
@@ -9234,6 +9278,9 @@
                         if (!targetEl) return;
                         var needsFilter = false;
                         if (activeTopic !== 'all' && targetEl.dataset.topic && targetEl.dataset.topic !== activeTopic) {
+                            if (!currentSearchQuery.trim()) {
+                                topicScrollPositions[activeTopic] = window.scrollY || window.pageYOffset || 0;
+                            }
                             activeTopic = 'all';
                             updateTopicTabStyles();
                             needsFilter = true;
@@ -9242,14 +9289,21 @@
                             currentSearchQuery = '';
                             needsFilter = true;
                         }
-                        if (needsFilter) applyFilters();
+                        if (needsFilter) {
+                            isRestoringTopicScroll = true;
+                            applyFilters();
+                        }
                         setTimeout(function() {
                             safeScrollIntoView(targetEl, 'start');
                             lastActiveSpyId = sectionId;
-                            setTimeout(function() { handleScroll(); }, 280);
+                            setTimeout(function() {
+                                isRestoringTopicScroll = false;
+                                handleScroll();
+                            }, 280);
                         }, 30);
                     },
                     scrollToTop: function() {
+                        topicScrollPositions[activeTopic] = 0;
                         safeScrollToTop();
                     },
                     jumpSearchMatch: function(delta) {

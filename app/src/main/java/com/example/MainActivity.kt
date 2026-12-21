@@ -30,8 +30,10 @@ class MainActivity : ComponentActivity() {
         setContent {
             val uiState by viewModel.uiState.collectAsStateWithLifecycle()
             val isDarkLightboxOpen = uiState.selectedAtlasPhoto != null || uiState.isLightboxOpen
+            val isAtlasHeaderHidden = uiState.activeTab == AppTab.ATLAS && uiState.isAtlasChromeEffectivelyHidden
             val forceDarkStatusBar = isDarkLightboxOpen ||
                 (uiState.activeTab != AppTab.NOTES &&
+                    !isAtlasHeaderHidden &&
                     uiState.spotterSession == null &&
                     uiState.activeQuizSession == null)
             DermNotesTheme(

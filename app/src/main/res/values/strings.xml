@@ -21,6 +21,7 @@
     <string name="nav_master_current_desc">Mark current section mastered</string>
     <string name="nav_note_current_desc">Edit personal note for current section</string>
     <string name="nav_scroll_top_desc">Scroll to top</string>
+    <string name="nav_show_bars_desc">Show header and navigation bars</string>
     <string name="nav_prev_section">Prev</string>
     <string name="nav_next_section">Next</string>
 
@@ -68,6 +69,8 @@
     <string name="atlas_read_in_notes">Read in Notes</string>
     <string name="atlas_empty_title">No matching clinical photos</string>
     <string name="atlas_empty_desc">Try clearing the filter or switching back to All Topics.</string>
+    <string name="atlas_show_controls">Show Controls</string>
+    <string name="atlas_show_controls_desc">Show Atlas header, filters, and navigation bar</string>
     <string name="spotter_title">OSCE Clinical Spotter</string>
     <string name="spotter_reveal">Reveal Diagnosis &amp; Clues</string>
     <string name="spotter_got_it">Got It</string>
